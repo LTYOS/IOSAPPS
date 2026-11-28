@@ -93,6 +93,12 @@
     "versions": [
       {
         "version": "1.6",
+        "date": "2026-11-28T17:17:08Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
+        "size": 57771555
+      },
+      {
+        "version": "1.6",
         "date": "2026-11-26T14:44:55Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
         "size": 54330260
@@ -102,12 +108,6 @@
         "date": "2026-11-26T14:29:47Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b40/STV-1.6b40-unsigned.ipa",
         "size": 54300569
-      },
-      {
-        "version": "1.6",
-        "date": "2026-11-26T10:29:49Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b39/STV-1.6b39-unsigned.ipa",
-        "size": 54299493
       }
     ]
   },
@@ -378,16 +378,16 @@
         "size": 44376316
       },
       {
+        "version": "4.6.126",
+        "date": "2026-11-28T16:12:55Z",
+        "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-v4.6.126-305-beta/duanjuzhijia2-4.6.126%2B305-ios-unsigned.ipa",
+        "size": 44445446
+      },
+      {
         "version": "4.6.108",
         "date": "2026-11-28T01:23:45Z",
         "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-app-v4.6.108-287/duanjuzhijia2-4.6.108%2B287-ios-unsigned.ipa",
         "size": 44340252
-      },
-      {
-        "version": "4.6.91",
-        "date": "2026-11-25T12:49:07Z",
-        "downloadURL": "https://github.com/jackherex/duanjuzhijia-down-ios/releases/download/ios-app-v4.6.91-270/duanjuzhijia2-4.6.91%2B270-ios-unsigned.ipa",
-        "size": 44113713
       }
     ]
   },
@@ -540,6 +540,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.9.3",
+        "date": "2026-11-28T18:01:10Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
+        "size": 54932311
+      },
+      {
         "version": "2.9.2",
         "date": "2026-11-28T10:22:07Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.2/APP_2.9.2.ipa",
@@ -550,12 +556,6 @@
         "date": "2026-11-27T18:47:05Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.1/APP_2.9.1.ipa",
         "size": 54732459
-      },
-      {
-        "version": "2.9.0",
-        "date": "2026-11-27T16:17:00Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.0/APP_2.9.0.ipa",
-        "size": 54562808
       }
     ]
   },
