@@ -93,6 +93,12 @@
     "versions": [
       {
         "version": "1.6",
+        "date": "2026-11-29T15:15:12Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
+        "size": 58139607
+      },
+      {
+        "version": "1.6",
         "date": "2026-11-29T13:46:22Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b48/STV-1.6b48-unsigned.ipa",
         "size": 58105353
@@ -102,12 +108,6 @@
         "date": "2026-11-28T17:17:08Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
         "size": 57771555
-      },
-      {
-        "version": "1.6",
-        "date": "2026-11-26T14:44:55Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
-        "size": 54330260
       }
     ]
   },
@@ -120,22 +120,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "3.2.0",
+        "version": "3.2.1",
+        "date": "2026-11-29T15:39:47Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+        "size": 5324985
+      },
+      {
+        "version": "3.2.1",
         "date": "2026-11-26T15:05:45Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.0_ios.ipa",
-        "size": 5543743
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.1_ios.ipa",
+        "size": 5548793
       },
       {
         "version": "3.2.0",
         "date": "2026-11-28T14:12:09Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
         "size": 5320793
-      },
-      {
-        "version": "3.1.2",
-        "date": "2026-11-27T19:01:14Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
-        "size": 5216729
       }
     ]
   },
@@ -540,22 +540,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.9.7",
+        "date": "2026-11-29T17:45:38Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
+        "size": 63789535
+      },
+      {
+        "version": "2.9.6",
+        "date": "2026-11-29T16:03:18Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.6/APP_2.9.6.ipa",
+        "size": 63666249
+      },
+      {
         "version": "2.9.5",
         "date": "2026-11-29T15:02:28Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
         "size": 57011375
-      },
-      {
-        "version": "2.9.4",
-        "date": "2026-11-29T10:55:15Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
-        "size": 54930936
-      },
-      {
-        "version": "2.9.3",
-        "date": "2026-11-28T18:01:10Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
-        "size": 54932311
       }
     ]
   },
@@ -820,22 +820,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.0.4",
+        "date": "2026-11-29T19:19:27Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
+        "size": 21959206
+      },
+      {
+        "version": "2.0.3",
+        "date": "2026-11-29T16:38:22Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
+        "size": 21945158
+      },
+      {
         "version": "2.0.2",
         "date": "2026-11-29T11:04:07Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
         "size": 21942303
-      },
-      {
-        "version": "2.0.1",
-        "date": "2026-11-29T07:38:01Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.1/DouDuo-2.0.1-unsigned.ipa",
-        "size": 24646144
-      },
-      {
-        "version": "2.0.0",
-        "date": "2026-11-29T04:05:31Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
-        "size": 24707836
       }
     ]
   },
@@ -848,6 +848,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.5.0",
+        "date": "2026-11-29T19:30:15Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
+        "size": 134404222
+      },
+      {
         "version": "1.4.1",
         "date": "2026-11-27T04:37:38Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
@@ -858,12 +864,6 @@
         "date": "2026-11-25T14:53:25Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa",
         "size": 129653636
-      },
-      {
-        "version": "1.3.0",
-        "date": "2026-11-20T20:04:40Z",
-        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.3.0/dsh-go-1.3.0-ios-unsigned.ipa",
-        "size": 126020561
       }
     ]
   },
@@ -948,6 +948,34 @@
         "date": "2026-11-28T06:29:28Z",
         "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
         "size": 20940372
+      }
+    ]
+  },
+  {
+    "repo": "Reukix/Reloc",
+    "bundle_id": "dev.reloc.ios",
+    "name": "Reloc",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/dev.reloc.ios.png",
+    "subtitle": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "1.0.7",
+        "date": "2026-11-29T08:58:46Z",
+        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
+        "size": 4749498
+      },
+      {
+        "version": "1.0.6",
+        "date": "2026-11-28T17:54:27Z",
+        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+        "size": 4452977
+      },
+      {
+        "version": "1.0.5",
+        "date": "2026-11-28T04:36:14Z",
+        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
+        "size": 3777311
       }
     ]
   }

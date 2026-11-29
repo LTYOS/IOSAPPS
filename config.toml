@@ -186,3 +186,7 @@ category = "utilities"
 [[app]]
 repo = "SheldonJoO/TreeNB"
 category = "utilities"
+
+[[app]]
+repo = "Reukix/Reloc"
+category = "utilities"
