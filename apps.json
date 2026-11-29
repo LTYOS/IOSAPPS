@@ -6,32 +6,152 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
-      "repo": "81199000/DouDuo",
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-11-29T04:05:31Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
-          "size": 24707836
+          "version": "2.9.5",
+          "date": "2026-11-29T15:02:28Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
+          "size": 57011375
         },
         {
-          "version": "1.7.5",
-          "date": "2026-11-26T20:01:46Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
-          "size": 23627752
+          "version": "2.9.4",
+          "date": "2026-11-29T10:55:15Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
+          "size": 54930936
         },
         {
-          "version": "1.7.4",
-          "date": "2026-11-26T08:38:34Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.4/DouDuo-1.7.4-unsigned.ipa",
-          "size": 23598616
+          "version": "2.9.3",
+          "date": "2026-11-28T18:01:10Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
+          "size": 54932311
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-11-29T13:46:22Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b48/STV-1.6b48-unsigned.ipa",
+          "size": 58105353
+        },
+        {
+          "version": "1.6",
+          "date": "2026-11-28T17:17:08Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
+          "size": 57771555
+        },
+        {
+          "version": "1.6",
+          "date": "2026-11-26T14:44:55Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
+          "size": 54330260
+        }
+      ]
+    },
+    {
+      "repo": "SheldonJoO/TreeNB",
+      "name": "树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
+      "localizedDescription": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.openssai.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.8",
+          "date": "2026-11-29T13:42:25Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
+          "size": 21030483
+        },
+        {
+          "version": "1.4.7",
+          "date": "2026-11-29T10:41:00Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.7/TreeNB-202611291747-unsigned.ipa",
+          "size": 21026725
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-11-28T06:29:28Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
+          "size": 20940372
+        }
+      ]
+    },
+    {
+      "repo": "openAnimeFlow/AnimeFlow",
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "subtitle": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "localizedDescription": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ligg.animeflow.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-11-29T12:08:42Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+          "size": 29762308
+        },
+        {
+          "version": "2.7.0",
+          "date": "2026-11-22T04:50:04Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
+          "size": 29735422
+        },
+        {
+          "version": "2.6.8",
+          "date": "2026-11-13T20:37:13Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.8/AnimeFlow-ios-2.6.8.ipa",
+          "size": 29518672
+        }
+      ]
+    },
+    {
+      "repo": "JosssphZhou/poki",
+      "name": "Poki",
+      "bundleIdentifier": "nz.zheha.poki",
+      "developerName": "JosssphZhou",
+      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "date": "2026-11-29T12:00:10Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
+          "size": 140147067
+        },
+        {
+          "version": "0.5.3",
+          "date": "2026-11-08T13:40:16Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.3-2932.ipa",
+          "size": 140150497
+        },
+        {
+          "version": "0.5.2",
+          "date": "2026-11-08T13:40:36Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.2-2927.ipa",
+          "size": 140147067
         }
       ]
     },
@@ -40,11 +160,17 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "subtitle": "# GuoDuo 1.1.0 · 清晰度调节 · 问题反馈 · 普通投屏  ## 新增：清晰度调节 - 播放页「更多」里可以选清晰度：自动（按网速）/ 1080P / 720P / 480P / 360P，选一次全局记住，预下载和推荐也按它取。 - 这一集没有你选的档位时，自动用最接近的更高一档。  ## 新增：问题反馈 - 「我的 → 设置 → 问题反馈」可以直接把问题发给开发者：机型和系统版本",
-      "localizedDescription": "# GuoDuo 1.1.0 · 清晰度调节 · 问题反馈 · 普通投屏  ## 新增：清晰度调节 - 播放页「更多」里可以选清晰度：自动（按网速）/ 1080P / 720P / 480P / 360P，选一次全局记住，预下载和推荐也按它取。 - 这一集没有你选的档位时，自动用最接近的更高一档。  ## 新增：问题反馈 - 「我的 → 设置 → 问题反馈」可以直接把问题发给开发者：机型和系统版本",
+      "subtitle": "# GuoDuo 1.1.1 · 播放更稳 · 收藏显示看到第几集 · 问题反馈看进度  ## 播放 - **部分剧集放不了**：有些剧集的片源只有 iPhone 解不了的编码，现在会先换一条能放的片源再播，不再直接报错。 - **「匿名播放设备注册失败」**：注册服务器连不上时自动换备用地址重试，不用再手动重进。  ## 收藏与点赞 - 收藏页和点赞列表显示「看到第 N 集 · 共 M 集」，接",
+      "localizedDescription": "# GuoDuo 1.1.1 · 播放更稳 · 收藏显示看到第几集 · 问题反馈看进度  ## 播放 - **部分剧集放不了**：有些剧集的片源只有 iPhone 解不了的编码，现在会先换一条能放的片源再播，不再直接报错。 - **「匿名播放设备注册失败」**：注册服务器连不上时自动换备用地址重试，不用再手动重进。  ## 收藏与点赞 - 收藏页和点赞列表显示「看到第 N 集 · 共 M 集」，接",
       "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-29T11:04:30Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
+          "size": 5873716
+        },
         {
           "version": "1.1.0",
           "date": "2026-11-29T03:59:05Z",
@@ -56,12 +182,36 @@
           "date": "2026-11-26T16:49:45Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.1/GuoDuo-1.0.1-unsigned.ipa",
           "size": 5439351
+        }
+      ]
+    },
+    {
+      "repo": "81199000/DouDuo",
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2026-11-29T11:04:07Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
+          "size": 21942303
         },
         {
-          "version": "1.0.0",
-          "date": "2026-11-26T06:35:28Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.0/GuoDuo-1.0.0-unsigned.ipa",
-          "size": 5340141
+          "version": "2.0.1",
+          "date": "2026-11-29T07:38:01Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.1/DouDuo-2.0.1-unsigned.ipa",
+          "size": 24646144
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-11-29T04:05:31Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
+          "size": 24707836
         }
       ]
     },
@@ -122,66 +272,6 @@
           "date": "2026-11-14T01:31:23Z",
           "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.0/Mori-v4.6.0-iOS-Unsigned.ipa",
           "size": 2179675
-        }
-      ]
-    },
-    {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.9.3",
-          "date": "2026-11-28T18:01:10Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
-          "size": 54932311
-        },
-        {
-          "version": "2.9.2",
-          "date": "2026-11-28T10:22:07Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.2/APP_2.9.2.ipa",
-          "size": 54730150
-        },
-        {
-          "version": "2.9.1",
-          "date": "2026-11-27T18:47:05Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.1/APP_2.9.1.ipa",
-          "size": 54732459
-        }
-      ]
-    },
-    {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.6",
-          "date": "2026-11-28T17:17:08Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-          "size": 57771555
-        },
-        {
-          "version": "1.6",
-          "date": "2026-11-26T14:44:55Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
-          "size": 54330260
-        },
-        {
-          "version": "1.6",
-          "date": "2026-11-26T14:29:47Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b40/STV-1.6b40-unsigned.ipa",
-          "size": 54300569
         }
       ]
     },
@@ -576,36 +666,6 @@
       ]
     },
     {
-      "repo": "openAnimeFlow/AnimeFlow",
-      "name": "AnimeFlow",
-      "bundleIdentifier": "com.ligg.animeflow",
-      "developerName": "openAnimeFlow",
-      "subtitle": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
-      "localizedDescription": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ligg.animeflow.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.7.0",
-          "date": "2026-11-22T04:50:04Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
-          "size": 29735422
-        },
-        {
-          "version": "2.6.8",
-          "date": "2026-11-13T20:37:13Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.8/AnimeFlow-ios-2.6.8.ipa",
-          "size": 29518672
-        },
-        {
-          "version": "2.6.7",
-          "date": "2026-11-02T19:29:02Z",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.6.7/AnimeFlow-ios-2.6.7.ipa",
-          "size": 29378160
-        }
-      ]
-    },
-    {
       "repo": "Kianuni/Camlo",
       "name": "Camlo",
       "bundleIdentifier": "com.kianuni.Camlo",
@@ -842,36 +902,6 @@
           "date": "2026-10-30T03:02:00Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
           "size": 16818331
-        }
-      ]
-    },
-    {
-      "repo": "JosssphZhou/poki",
-      "name": "Poki",
-      "bundleIdentifier": "nz.zheha.poki",
-      "developerName": "JosssphZhou",
-      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.5.2",
-          "date": "2026-11-08T13:40:16Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.2-2922.ipa",
-          "size": 139963740
-        },
-        {
-          "version": "0.5.2",
-          "date": "2026-11-09T11:54:14Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.2-2922.ipa",
-          "size": 139963740
-        },
-        {
-          "version": "0.5.1",
-          "date": "2026-11-27T05:36:09Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.1/Poki-external-0.5.1-2912.ipa",
-          "size": 139662091
         }
       ]
     },

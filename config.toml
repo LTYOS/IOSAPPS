@@ -182,3 +182,7 @@ category = "utilities"
 [[app]]
 repo = "Ebony-Vinyl/dsh-our-free-model"
 category = "utilities"
+
+[[app]]
+repo = "SheldonJoO/TreeNB"
+category = "utilities"
