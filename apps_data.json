@@ -121,15 +121,15 @@
     "versions": [
       {
         "version": "3.2.0",
+        "date": "2026-11-26T15:05:45Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.0_ios.ipa",
+        "size": 5543743
+      },
+      {
+        "version": "3.2.0",
         "date": "2026-11-28T14:12:09Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
         "size": 5320793
-      },
-      {
-        "version": "3.1.2",
-        "date": "2026-11-26T15:05:45Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.1.2_ios.ipa",
-        "size": 5545134
       },
       {
         "version": "3.1.2",
@@ -568,6 +568,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "4.7.0",
+        "date": "2026-11-28T23:53:24Z",
+        "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+        "size": 2257092
+      },
+      {
         "version": "4.6.1",
         "date": "2026-11-20T23:42:35Z",
         "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
@@ -578,12 +584,6 @@
         "date": "2026-11-14T01:31:23Z",
         "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.0/Mori-v4.6.0-iOS-Unsigned.ipa",
         "size": 2179675
-      },
-      {
-        "version": "4.5.2",
-        "date": "2026-11-05T22:19:00Z",
-        "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.5.2/Mori-v4.5.2-iOS-Unsigned.ipa",
-        "size": 2099534
       }
     ]
   },
@@ -788,9 +788,15 @@
     "bundle_id": "me.rrmm.hongguo",
     "name": "GuoDuo",
     "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
-    "subtitle": "# GuoDuo 1.0.1  ## 修复 - 修复每部剧只显示前 3 集的问题：红果官网收紧了分集列表，现在改从红果 App 接口取完整分集，所有集数都能看到、都能播。  ## 播放 - 边下边播：点开一集，文件头一到就开始播，不用等整集下完；往后拖到还没下到的地方也能接着播。 - 上滑下一集更顺：下一集提前准备好，滑过去直接接上，不再闪黑、不再先铺满再缩回。 - 滑动切集时不再闪出暂停键和标题",
+    "subtitle": "# GuoDuo 1.1.0 · 清晰度调节 · 问题反馈 · 普通投屏  ## 新增：清晰度调节 - 播放页「更多」里可以选清晰度：自动（按网速）/ 1080P / 720P / 480P / 360P，选一次全局记住，预下载和推荐也按它取。 - 这一集没有你选的档位时，自动用最接近的更高一档。  ## 新增：问题反馈 - 「我的 → 设置 → 问题反馈」可以直接把问题发给开发者：机型和系统版本",
     "category": "utilities",
     "versions": [
+      {
+        "version": "1.1.0",
+        "date": "2026-11-29T03:59:05Z",
+        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.0/GuoDuo-1.1.0-unsigned.ipa",
+        "size": 5847328
+      },
       {
         "version": "1.0.1",
         "date": "2026-11-26T16:49:45Z",
@@ -802,12 +808,6 @@
         "date": "2026-11-26T06:35:28Z",
         "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.0/GuoDuo-1.0.0-unsigned.ipa",
         "size": 5340141
-      },
-      {
-        "version": "0.7.0",
-        "date": "2026-11-23T18:43:13Z",
-        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v0.7.0/GuoDuo-0.7.0-unsigned.ipa",
-        "size": 4131672
       }
     ]
   },
@@ -820,6 +820,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.0.0",
+        "date": "2026-11-29T04:05:31Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
+        "size": 24707836
+      },
+      {
         "version": "1.7.5",
         "date": "2026-11-26T20:01:46Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
@@ -830,12 +836,6 @@
         "date": "2026-11-26T08:38:34Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.4/DouDuo-1.7.4-unsigned.ipa",
         "size": 23598616
-      },
-      {
-        "version": "1.7.3",
-        "date": "2026-11-24T06:51:33Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v1.7.3/DouDuo-1.7.3-unsigned.ipa",
-        "size": 23555736
       }
     ]
   },
@@ -904,6 +904,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.15.5",
+        "date": "2026-11-29T00:11:59Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
+        "size": 18037274
+      },
+      {
         "version": "0.15.4",
         "date": "2026-11-20T02:09:37Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa",
@@ -914,12 +920,6 @@
         "date": "2026-11-19T10:19:57Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.3/HentaiPark-0.15.3-84-ios-arm64-unsigned.ipa",
         "size": 18035069
-      },
-      {
-        "version": "0.15.2",
-        "date": "2026-11-19T04:42:15Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.2/HentaiPark-0.15.2-83-ios-arm64-unsigned.ipa",
-        "size": 18025060
       }
     ]
   }

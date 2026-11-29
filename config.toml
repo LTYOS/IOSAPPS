@@ -178,3 +178,7 @@ category = "utilities"
 [[app]]
 repo = "twobirdsfly/Hentai-Park"
 category = "utilities"
+
+[[app]]
+repo = "Ebony-Vinyl/dsh-our-free-model"
+category = "utilities"
