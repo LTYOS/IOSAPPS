@@ -121,15 +121,15 @@
     "versions": [
       {
         "version": "3.2.1",
-        "date": "2026-11-29T15:39:47Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-        "size": 5324985
+        "date": "2026-11-26T15:05:45Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.1_ios.ipa",
+        "size": 5546903
       },
       {
         "version": "3.2.1",
-        "date": "2026-11-26T15:05:45Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.1_ios.ipa",
-        "size": 5548793
+        "date": "2026-11-29T15:39:47Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+        "size": 5324985
       },
       {
         "version": "3.2.0",
