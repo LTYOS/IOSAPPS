@@ -8,6 +8,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.0.5",
+        "date": "2026-11-30T18:26:21Z",
+        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
+        "size": 34755551
+      },
+      {
         "version": "2.0.4",
         "date": "2026-11-27T01:29:07Z",
         "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.4-116/guoapp-2.0.4%2B116-ios-unsigned.ipa",
@@ -18,12 +24,6 @@
         "date": "2026-11-21T18:31:19Z",
         "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.3-115/guoapp-2.0.3%2B115-ios-unsigned.ipa",
         "size": 34300644
-      },
-      {
-        "version": "2.0.2",
-        "date": "2026-11-19T01:03:04Z",
-        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.2-114/guoapp-2.0.2%2B114-ios-unsigned.ipa",
-        "size": 34234019
       }
     ]
   },
@@ -92,22 +92,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "1.6",
-        "date": "2026-11-29T15:15:12Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
-        "size": 58139607
+        "version": "1.0.4",
+        "date": "2026-11-30T15:15:22Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.4-release/STV-1.0.4b5-unsigned.ipa",
+        "size": 58406958
       },
       {
-        "version": "1.6",
-        "date": "2026-11-29T13:46:22Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b48/STV-1.6b48-unsigned.ipa",
-        "size": 58105353
+        "version": "1.0.3",
+        "date": "2026-11-30T12:43:17Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.3-release/STV-1.0.3b4-unsigned.ipa",
+        "size": 58362661
       },
       {
-        "version": "1.6",
-        "date": "2026-11-28T17:17:08Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-        "size": 57771555
+        "version": "1.0.2",
+        "date": "2026-11-30T11:35:28Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.2-release/STV-1.0.2b3-unsigned.ipa",
+        "size": 58362971
       }
     ]
   },
@@ -120,22 +120,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.3.0",
+        "date": "2026-11-30T22:01:11Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+        "size": 5341310
+      },
+      {
         "version": "3.2.1",
         "date": "2026-11-26T15:05:45Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.2.1_ios.ipa",
-        "size": 5546903
+        "size": 5546875
       },
       {
         "version": "3.2.1",
         "date": "2026-11-29T15:39:47Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
         "size": 5324985
-      },
-      {
-        "version": "3.2.0",
-        "date": "2026-11-28T14:12:09Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
-        "size": 5320793
       }
     ]
   },
@@ -540,22 +540,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "2.9.7",
-        "date": "2026-11-29T17:45:38Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
-        "size": 63789535
+        "version": "3.0.1",
+        "date": "2026-11-30T17:23:42Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
+        "size": 73405377
       },
       {
-        "version": "2.9.6",
-        "date": "2026-11-29T16:03:18Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.6/APP_2.9.6.ipa",
-        "size": 63666249
+        "version": "3.0.0",
+        "date": "2026-11-30T11:20:34Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.0/APP_3.0.0.ipa",
+        "size": 73192442
       },
       {
-        "version": "2.9.5",
-        "date": "2026-11-29T15:02:28Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
-        "size": 57011375
+        "version": "2.9.8",
+        "date": "2026-11-30T07:46:54Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.8/APP_2.9.8.ipa",
+        "size": 73153880
       }
     ]
   },
@@ -788,9 +788,15 @@
     "bundle_id": "me.rrmm.hongguo",
     "name": "GuoDuo",
     "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
-    "subtitle": "# GuoDuo 1.1.1 · 播放更稳 · 收藏显示看到第几集 · 问题反馈看进度  ## 播放 - **部分剧集放不了**：有些剧集的片源只有 iPhone 解不了的编码，现在会先换一条能放的片源再播，不再直接报错。 - **「匿名播放设备注册失败」**：注册服务器连不上时自动换备用地址重试，不用再手动重进。  ## 收藏与点赞 - 收藏页和点赞列表显示「看到第 N 集 · 共 M 集」，接",
+    "subtitle": "# GuoDuo 1.1.2 · 换上绿果播放核心，选集和起播更快  ## 播放 - **全集列表和取流换成绿果核心**：几百集的剧也能很快列出全集，点开一集通常不到 1 秒就能拿到片源，清晰度最高到 1080p。核心出问题时会自动退回原来的方式，不会因此放不了。 - **切到后台再回来也能接着放**：修复了切出 App 一会儿再回来，后面的剧集一直加载失败的问题。 - **个别剧集只有声音没有画",
     "category": "utilities",
     "versions": [
+      {
+        "version": "1.1.2",
+        "date": "2026-11-30T14:54:03Z",
+        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.2/GuoDuo-1.1.2-unsigned.ipa",
+        "size": 8011626
+      },
       {
         "version": "1.1.1",
         "date": "2026-11-29T11:04:30Z",
@@ -802,40 +808,34 @@
         "date": "2026-11-29T03:59:05Z",
         "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.0/GuoDuo-1.1.0-unsigned.ipa",
         "size": 5847328
-      },
-      {
-        "version": "1.0.1",
-        "date": "2026-11-26T16:49:45Z",
-        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.0.1/GuoDuo-1.0.1-unsigned.ipa",
-        "size": 5439351
       }
     ]
   },
   {
     "repo": "81199000/DouDuo",
-    "bundle_id": "me.rrmm.douduo",
-    "name": "DouDuo",
-    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
+    "bundle_id": "me.rrmm.douduo.beta",
+    "name": "DouDuo β",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.beta.png",
     "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
     "category": "utilities",
     "versions": [
       {
-        "version": "2.0.4",
-        "date": "2026-11-29T19:19:27Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
-        "size": 21959206
+        "version": "2.0.5",
+        "date": "2026-11-30T20:04:15Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5-beta.4/DouDuo-2.0.5-beta.4-unsigned.ipa",
+        "size": 21772218
       },
       {
-        "version": "2.0.3",
-        "date": "2026-11-29T16:38:22Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.3/DouDuo-2.0.3-unsigned.ipa",
-        "size": 21945158
+        "version": "2.0.5",
+        "date": "2026-11-30T18:49:10Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5-beta.3/DouDuo-2.0.5-beta.3-unsigned.ipa",
+        "size": 21760700
       },
       {
-        "version": "2.0.2",
-        "date": "2026-11-29T11:04:07Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.2/DouDuo-2.0.2-unsigned.ipa",
-        "size": 21942303
+        "version": "2.0.5",
+        "date": "2026-11-30T17:22:18Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5-beta.2/DouDuo-2.0.5-beta.2-unsigned.ipa",
+        "size": 21760002
       }
     ]
   },
@@ -848,6 +848,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.6.0",
+        "date": "2026-11-30T17:00:12Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
+        "size": 136827035
+      },
+      {
         "version": "1.5.0",
         "date": "2026-11-29T19:30:15Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
@@ -858,12 +864,6 @@
         "date": "2026-11-27T04:37:38Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.1/dsh-go-1.4.1-ios-unsigned.ipa",
         "size": 129673089
-      },
-      {
-        "version": "1.4.0",
-        "date": "2026-11-25T14:53:25Z",
-        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.4.0/dsh-go-1.4.0-ios-unsigned.ipa",
-        "size": 129653636
       }
     ]
   },
@@ -932,6 +932,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.4.9",
+        "date": "2026-11-30T15:50:07Z",
+        "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.9/TreeNB-202611302216-unsigned.ipa",
+        "size": 21119368
+      },
+      {
         "version": "1.4.8",
         "date": "2026-11-29T13:42:25Z",
         "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
@@ -942,40 +948,6 @@
         "date": "2026-11-29T10:41:00Z",
         "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.7/TreeNB-202611291747-unsigned.ipa",
         "size": 21026725
-      },
-      {
-        "version": "1.4.6",
-        "date": "2026-11-28T06:29:28Z",
-        "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
-        "size": 20940372
-      }
-    ]
-  },
-  {
-    "repo": "Reukix/Reloc",
-    "bundle_id": "dev.reloc.ios",
-    "name": "Reloc",
-    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/dev.reloc.ios.png",
-    "subtitle": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-    "category": "utilities",
-    "versions": [
-      {
-        "version": "1.0.7",
-        "date": "2026-11-29T08:58:46Z",
-        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-        "size": 4749498
-      },
-      {
-        "version": "1.0.6",
-        "date": "2026-11-28T17:54:27Z",
-        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
-        "size": 4452977
-      },
-      {
-        "version": "1.0.5",
-        "date": "2026-11-28T04:36:14Z",
-        "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-        "size": 3777311
       }
     ]
   }
