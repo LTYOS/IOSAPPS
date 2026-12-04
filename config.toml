@@ -190,3 +190,7 @@ category = "utilities"
 [[app]]
 repo = "Reukix/Reloc"
 category = "utilities"
+
+[[app]]
+repo = "oilycn/Gnoix"
+category = "utilities"

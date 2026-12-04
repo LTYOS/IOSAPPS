@@ -92,6 +92,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.12",
+        "date": "2026-12-03T13:24:50Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
+        "size": 60250677
+      },
+      {
         "version": "1.0.11",
         "date": "2026-12-02T16:01:39Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.11-release/STV-1.0.11b12-unsigned.ipa",
@@ -102,12 +108,6 @@
         "date": "2026-12-02T14:54:47Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.10-release/STV-1.0.10b11-unsigned.ipa",
         "size": 59801347
-      },
-      {
-        "version": "1.0.9",
-        "date": "2026-12-02T09:01:09Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.9-release/STV-1.0.9b10-unsigned.ipa",
-        "size": 59784028
       }
     ]
   },
@@ -123,7 +123,7 @@
         "version": "3.3.2",
         "date": "2026-11-26T15:05:45Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.3.2_ios.ipa",
-        "size": 5673580
+        "size": 5684997
       },
       {
         "version": "3.3.1",
@@ -792,6 +792,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.0.8",
+        "date": "2026-12-03T17:02:47Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+        "size": 22076053
+      },
+      {
         "version": "2.0.7",
         "date": "2026-12-02T17:30:40Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.7/DouDuo-2.0.7-unsigned.ipa",
@@ -802,12 +808,6 @@
         "date": "2026-12-02T07:05:15Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.6/DouDuo-2.0.6-unsigned.ipa",
         "size": 22008261
-      },
-      {
-        "version": "2.0.5",
-        "date": "2026-12-01T13:03:04Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
-        "size": 21986304
       }
     ]
   },
@@ -920,6 +920,34 @@
         "date": "2026-11-28T06:29:28Z",
         "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
         "size": 20940372
+      }
+    ]
+  },
+  {
+    "repo": "oilycn/Gnoix",
+    "bundle_id": "cn.oily.gnoix",
+    "name": "Gnoix",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+    "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · Legado 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "1.3.30",
+        "date": "2026-12-03T11:22:50Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.30/Gnoix_v1.3.30.ipa",
+        "size": 15545183
+      },
+      {
+        "version": "1.3.29",
+        "date": "2026-12-03T05:35:17Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.29/Gnoix_v1.3.29.ipa",
+        "size": 15467879
+      },
+      {
+        "version": "1.3.28",
+        "date": "2026-12-03T04:54:36Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.28/Gnoix_v1.3.28.ipa",
+        "size": 15466948
       }
     ]
   }
