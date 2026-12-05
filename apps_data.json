@@ -121,9 +121,9 @@
     "versions": [
       {
         "version": "3.4.1",
-        "date": "2026-11-26T15:05:45Z",
+        "date": "2026-12-05T09:10:12Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.4.1_ios.ipa",
-        "size": 5766445
+        "size": 5622775
       },
       {
         "version": "3.4.1",
@@ -372,6 +372,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.1.6",
+        "date": "2026-12-05T11:38:27Z",
+        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+        "size": 21472249
+      },
+      {
         "version": "3.1.5",
         "date": "2026-12-04T08:50:01Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
@@ -382,12 +388,6 @@
         "date": "2026-12-02T11:51:38Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
         "size": 21581388
-      },
-      {
-        "version": "3.1.3",
-        "date": "2026-11-25T02:28:50Z",
-        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
-        "size": 21572090
       }
     ]
   },
