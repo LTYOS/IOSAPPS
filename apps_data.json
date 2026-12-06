@@ -120,6 +120,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.5.7",
+        "date": "2026-12-06T17:36:13Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+        "size": 6253778
+      },
+      {
         "version": "3.5.5",
         "date": "2026-12-06T14:33:25Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
@@ -130,12 +136,6 @@
         "date": "2026-12-06T08:24:15Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
         "size": 6137346
-      },
-      {
-        "version": "3.5.3",
-        "date": "2026-12-06T06:48:32Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
-        "size": 6108530
       }
     ]
   },
@@ -512,6 +512,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.0.9",
+        "date": "2026-12-06T21:53:18Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+        "size": 67997673
+      },
+      {
         "version": "3.0.8",
         "date": "2026-12-06T10:06:00Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
@@ -522,12 +528,6 @@
         "date": "2026-12-04T17:19:11Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
         "size": 73472086
-      },
-      {
-        "version": "3.0.6",
-        "date": "2026-12-02T12:15:50Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
-        "size": 73341804
       }
     ]
   },
@@ -792,6 +792,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.1.1",
+        "date": "2026-12-06T18:53:29Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+        "size": 22110375
+      },
+      {
         "version": "2.1.0",
         "date": "2026-12-05T20:20:01Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
@@ -802,12 +808,6 @@
         "date": "2026-12-05T16:44:16Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
         "size": 22084386
-      },
-      {
-        "version": "2.0.8",
-        "date": "2026-12-03T17:02:47Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-        "size": 22076053
       }
     ]
   },
