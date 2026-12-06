@@ -6,6 +6,156 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "LinkPass888/Kazumi-Swift",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.7",
+          "date": "2026-12-06T14:49:48Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-12-05T11:38:27Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "size": 21472249
+        },
+        {
+          "version": "3.1.5",
+          "date": "2026-12-04T08:50:01Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
+          "size": 21607361
+        }
+      ]
+    },
+    {
+      "repo": "zxsos/HGhubX",
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.5.5",
+          "date": "2026-12-06T14:33:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
+          "size": 6202419
+        },
+        {
+          "version": "3.5.4",
+          "date": "2026-12-06T08:24:15Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.4/HGhubX_3.5.4_ios.ipa",
+          "size": 6137346
+        },
+        {
+          "version": "3.5.3",
+          "date": "2026-12-06T06:48:32Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
+          "size": 6108530
+        }
+      ]
+    },
+    {
+      "repo": "Predidit/Kazumi",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508
+        },
+        {
+          "version": "2.4.7",
+          "date": "2026-11-26T05:31:42Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "size": 30376353
+        },
+        {
+          "version": "2.4.6",
+          "date": "2026-11-22T05:42:23Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
+          "size": 30369553
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:06:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
+          "size": 67946056
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:19:11Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
+          "size": 73472086
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-02T12:15:50Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
+          "size": 73341804
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-06T08:59:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+          "size": 60637483
+        },
+        {
+          "version": "1.0.14",
+          "date": "2026-12-06T07:17:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.14-release/STV-1.0.14b15-unsigned.ipa",
+          "size": 60637231
+        },
+        {
+          "version": "1.0.13",
+          "date": "2026-12-04T12:05:11Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
+          "size": 60525586
+        }
+      ]
+    },
+    {
       "repo": "81199000/GuoDuo",
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
@@ -126,66 +276,6 @@
       ]
     },
     {
-      "repo": "LinkPass888/Kazumi-Swift",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.6",
-          "date": "2026-12-05T11:38:27Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "size": 21472249
-        },
-        {
-          "version": "3.1.5",
-          "date": "2026-12-04T08:50:01Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-          "size": 21607361
-        },
-        {
-          "version": "3.1.4",
-          "date": "2026-12-02T11:51:38Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
-          "size": 21581388
-        }
-      ]
-    },
-    {
-      "repo": "zxsos/HGhubX",
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.5.2",
-          "date": "2026-12-05T09:10:12Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/test-pre/HGhubX_3.5.2_ios.ipa",
-          "size": 6064080
-        },
-        {
-          "version": "3.4.1",
-          "date": "2026-12-04T23:11:15Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.1/HGhubX_3.4.1_ios.ipa",
-          "size": 5519883
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-02T02:53:45Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-          "size": 5353722
-        }
-      ]
-    },
-    {
       "repo": "LiveContainer/LiveContainer",
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -276,36 +366,6 @@
       ]
     },
     {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:19:11Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
-          "size": 73472086
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:15:50Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.6/APP_3.0.6.ipa",
-          "size": 73341804
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-02T09:36:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.5/APP_3.0.5.ipa",
-          "size": 73339128
-        }
-      ]
-    },
-    {
       "repo": "oilycn/Gnoix",
       "name": "Gnoix",
       "bundleIdentifier": "cn.oily.gnoix",
@@ -319,7 +379,7 @@
           "version": "1.3.32",
           "date": "2026-12-04T12:09:38Z",
           "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.32/Gnoix_v1.3.32.ipa",
-          "size": 27508637
+          "size": 27512377
         },
         {
           "version": "1.3.31",
@@ -332,36 +392,6 @@
           "date": "2026-12-03T11:22:50Z",
           "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.30/Gnoix_v1.3.30.ipa",
           "size": 15545183
-        }
-      ]
-    },
-    {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-04T12:05:11Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
-          "size": 60525586
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-03T13:24:50Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
-          "size": 60250677
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-02T16:01:39Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.11-release/STV-1.0.11b12-unsigned.ipa",
-          "size": 59902825
         }
       ]
     },
@@ -572,36 +602,6 @@
           "date": "2026-11-07T07:04:13Z",
           "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.9/FlClash-0.9.9-ios-arm64-unsigned.ipa",
           "size": 88855487
-        }
-      ]
-    },
-    {
-      "repo": "Predidit/Kazumi",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.4.7",
-          "date": "2026-11-26T05:31:42Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353
-        },
-        {
-          "version": "2.4.6",
-          "date": "2026-11-22T05:42:23Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
-          "size": 30369553
-        },
-        {
-          "version": "2.4.5",
-          "date": "2026-11-21T05:56:21Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
-          "size": 30370674
         }
       ]
     },
