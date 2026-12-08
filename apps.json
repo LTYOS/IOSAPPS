@@ -6,32 +6,32 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "repo": "ios151/One-releases",
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.17",
-          "date": "2026-12-07T05:43:01Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
-          "size": 60658759
+          "version": "2.0.0-24",
+          "date": "2026-12-07T21:33:52Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406
         },
         {
-          "version": "1.0.16",
-          "date": "2026-12-07T03:50:27Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release/STV-1.0.16b17-unsigned.ipa",
-          "size": 60661994
+          "version": "1.7.2-23",
+          "date": "2026-12-04T17:49:08Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590
         },
         {
-          "version": "1.0.15",
-          "date": "2026-12-06T08:59:51Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
-          "size": 60637483
+          "version": "1.7.1-22",
+          "date": "2026-11-04T16:15:28Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
+          "size": 1692085
         }
       ]
     },
@@ -46,22 +46,232 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.5.8",
-          "date": "2026-12-07T02:29:42Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.8/HGhubX_3.5.8_ios.ipa",
-          "size": 6370082
+          "version": "3.6.3",
+          "date": "2026-12-07T19:47:17Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
+          "size": 6879812
         },
         {
-          "version": "3.5.7",
-          "date": "2026-12-06T17:36:13Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-          "size": 6253778
+          "version": "3.6.2",
+          "date": "2026-12-07T12:56:14Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.2/HGhubX_3.6.2_ios.ipa",
+          "size": 6852507
         },
         {
-          "version": "3.5.5",
-          "date": "2026-12-06T14:33:25Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.5/HGhubX_3.5.5_ios.ipa",
-          "size": 6202419
+          "version": "3.6.1",
+          "date": "2026-12-07T07:06:38Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.1/HGhubX_3.6.1_ios.ipa",
+          "size": 6761737
+        }
+      ]
+    },
+    {
+      "repo": "chenx-dust/FlClash-Patched",
+      "name": "FlClash",
+      "bundleIdentifier": "cc.chenx.flclash",
+      "developerName": "chenx-dust",
+      "subtitle": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
+      "localizedDescription": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cc.chenx.flclash.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.12",
+          "date": "2026-12-07T18:14:15Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
+          "size": 89228470
+        },
+        {
+          "version": "0.9.11",
+          "date": "2026-11-27T17:03:48Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.11/FlClash-0.9.11-ios-arm64-unsigned.ipa",
+          "size": 89183515
+        },
+        {
+          "version": "0.9.10",
+          "date": "2026-11-16T14:41:43Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.10/FlClash-0.9.10-ios-arm64-unsigned.ipa",
+          "size": 88900457
+        }
+      ]
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.16.1",
+          "date": "2026-12-07T17:03:44Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+          "size": 15545295
+        },
+        {
+          "version": "0.16.0",
+          "date": "2026-12-07T13:01:58Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+          "size": 15463896
+        },
+        {
+          "version": "0.15.6",
+          "date": "2026-12-05T19:42:57Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
+          "size": 18053575
+        }
+      ]
+    },
+    {
+      "repo": "LinkPass888/Kazumi-Swift",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.8",
+          "date": "2026-12-07T16:28:35Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+          "size": 21469654
+        },
+        {
+          "version": "3.1.7",
+          "date": "2026-12-06T14:49:48Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-12-05T11:38:27Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "size": 21472249
+        }
+      ]
+    },
+    {
+      "repo": "oilycn/Gnoix",
+      "name": "Gnoix",
+      "bundleIdentifier": "cn.oily.gnoix",
+      "developerName": "oilycn",
+      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · Legado 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · Legado 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.33",
+          "date": "2026-12-07T16:20:29Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.33/Gnoix_v1.3.33.ipa",
+          "size": 27709247
+        },
+        {
+          "version": "1.3.32",
+          "date": "2026-12-04T12:09:38Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.32/Gnoix_v1.3.32.ipa",
+          "size": 27512377
+        },
+        {
+          "version": "1.3.31",
+          "date": "2026-12-04T08:53:09Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.31/Gnoix_v1.3.31.ipa",
+          "size": 15555774
+        }
+      ]
+    },
+    {
+      "repo": "Predidit/Kazumi",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267
+        },
+        {
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508
+        },
+        {
+          "version": "2.4.7",
+          "date": "2026-11-26T05:31:42Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "size": 30376353
+        }
+      ]
+    },
+    {
+      "repo": "JosssphZhou/poki",
+      "name": "Poki",
+      "bundleIdentifier": "nz.zheha.poki",
+      "developerName": "JosssphZhou",
+      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.3",
+          "date": "2026-12-07T09:16:52Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597
+        },
+        {
+          "version": "0.5.4",
+          "date": "2026-11-08T13:40:16Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.4-2997.ipa",
+          "size": 154916584
+        },
+        {
+          "version": "0.5.3",
+          "date": "2026-11-08T13:40:36Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.18",
+          "date": "2026-12-07T08:37:50Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+          "size": 60656020
+        },
+        {
+          "version": "1.0.17",
+          "date": "2026-12-07T05:43:01Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
+          "size": 60658759
+        },
+        {
+          "version": "1.0.16",
+          "date": "2026-12-07T03:50:27Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release/STV-1.0.16b17-unsigned.ipa",
+          "size": 60661994
         }
       ]
     },
@@ -126,66 +336,6 @@
       ]
     },
     {
-      "repo": "LinkPass888/Kazumi-Swift",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.7",
-          "date": "2026-12-06T14:49:48Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
-          "size": 21460605
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-05T11:38:27Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "size": 21472249
-        },
-        {
-          "version": "3.1.5",
-          "date": "2026-12-04T08:50:01Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-          "size": 21607361
-        }
-      ]
-    },
-    {
-      "repo": "Predidit/Kazumi",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.4.8",
-          "date": "2026-12-06T14:02:10Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508
-        },
-        {
-          "version": "2.4.7",
-          "date": "2026-11-26T05:31:42Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353
-        },
-        {
-          "version": "2.4.6",
-          "date": "2026-11-22T05:42:23Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
-          "size": 30369553
-        }
-      ]
-    },
-    {
       "repo": "81199000/GuoDuo",
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
@@ -212,36 +362,6 @@
           "date": "2026-12-02T17:16:31Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
           "size": 8225246
-        }
-      ]
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "name": "HentaiPark",
-      "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.15.6",
-          "date": "2026-12-05T19:42:57Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
-          "size": 18053575
-        },
-        {
-          "version": "0.15.5",
-          "date": "2026-11-29T00:11:59Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.5/HentaiPark-0.15.5-86-ios-arm64-unsigned.ipa",
-          "size": 18037274
-        },
-        {
-          "version": "0.15.4",
-          "date": "2026-11-20T02:09:37Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.4/HentaiPark-0.15.4-85-ios-arm64-unsigned.ipa",
-          "size": 18027346
         }
       ]
     },
@@ -336,66 +456,6 @@
       ]
     },
     {
-      "repo": "ios151/One-releases",
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "developerName": "ios151",
-      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.7.2-23",
-          "date": "2026-12-04T17:49:08Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
-          "size": 1705590
-        },
-        {
-          "version": "1.7.1-22",
-          "date": "2026-11-04T16:15:28Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
-          "size": 1692085
-        },
-        {
-          "version": "1.7.0-21",
-          "date": "2026-10-31T12:36:53Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.0-21/One-unsigned.ipa",
-          "size": 1668131
-        }
-      ]
-    },
-    {
-      "repo": "oilycn/Gnoix",
-      "name": "Gnoix",
-      "bundleIdentifier": "cn.oily.gnoix",
-      "developerName": "oilycn",
-      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · Legado 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · Legado 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.32",
-          "date": "2026-12-04T12:09:38Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.32/Gnoix_v1.3.32.ipa",
-          "size": 27512377
-        },
-        {
-          "version": "1.3.31",
-          "date": "2026-12-04T08:53:09Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.31/Gnoix_v1.3.31.ipa",
-          "size": 15555774
-        },
-        {
-          "version": "1.3.30",
-          "date": "2026-12-03T11:22:50Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.30/Gnoix_v1.3.30.ipa",
-          "size": 15545183
-        }
-      ]
-    },
-    {
       "repo": "lmentor/tvbox-silicon",
       "name": "Yingxia",
       "bundleIdentifier": "com.jo32.yingxia.ios",
@@ -468,8 +528,8 @@
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261206.b83ecd4-ios-unsigned.ipa",
-          "size": 54839258
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261208.00a8667-ios-unsigned.ipa",
+          "size": 54973921
         },
         {
           "version": "2.0.6",
@@ -572,36 +632,6 @@
           "date": "2026-11-19T13:48:12Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
           "size": 6948787
-        }
-      ]
-    },
-    {
-      "repo": "chenx-dust/FlClash-Patched",
-      "name": "FlClash",
-      "bundleIdentifier": "cc.chenx.flclash",
-      "developerName": "chenx-dust",
-      "subtitle": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
-      "localizedDescription": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cc.chenx.flclash.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.9.11",
-          "date": "2026-11-27T17:03:48Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.11/FlClash-0.9.11-ios-arm64-unsigned.ipa",
-          "size": 89183515
-        },
-        {
-          "version": "0.9.10",
-          "date": "2026-11-16T14:41:43Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.10/FlClash-0.9.10-ios-arm64-unsigned.ipa",
-          "size": 88900457
-        },
-        {
-          "version": "0.9.9",
-          "date": "2026-11-07T07:04:13Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.9/FlClash-0.9.9-ios-arm64-unsigned.ipa",
-          "size": 88855487
         }
       ]
     },
@@ -902,36 +932,6 @@
           "date": "2026-10-30T03:02:00Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
           "size": 16818331
-        }
-      ]
-    },
-    {
-      "repo": "JosssphZhou/poki",
-      "name": "Poki",
-      "bundleIdentifier": "nz.zheha.poki",
-      "developerName": "JosssphZhou",
-      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.5.3",
-          "date": "2026-11-08T13:40:16Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.3-2937.ipa",
-          "size": 140148033
-        },
-        {
-          "version": "0.5.3",
-          "date": "2026-11-09T11:54:14Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.3-2937.ipa",
-          "size": 140148033
-        },
-        {
-          "version": "0.5.2",
-          "date": "2026-11-29T12:00:10Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
-          "size": 140147067
         }
       ]
     },
