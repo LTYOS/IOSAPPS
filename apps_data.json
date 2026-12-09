@@ -92,6 +92,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.19",
+        "date": "2026-12-09T04:03:51Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+        "size": 60729074
+      },
+      {
         "version": "1.0.18",
         "date": "2026-12-07T08:37:50Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
@@ -102,12 +108,6 @@
         "date": "2026-12-07T05:43:01Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
         "size": 60658759
-      },
-      {
-        "version": "1.0.16",
-        "date": "2026-12-07T03:50:27Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.16-release/STV-1.0.16b17-unsigned.ipa",
-        "size": 60661994
       }
     ]
   },
@@ -120,22 +120,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.7.2",
+        "date": "2026-12-09T17:21:06Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
+        "size": 7395577
+      },
+      {
+        "version": "3.7.1",
+        "date": "2026-12-09T14:15:27Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.1/HGhubX_3.7.1_ios.ipa",
+        "size": 7002824
+      },
+      {
         "version": "3.7.0",
         "date": "2026-12-08T18:58:15Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
         "size": 6956906
-      },
-      {
-        "version": "3.6.5",
-        "date": "2026-12-08T10:25:59Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
-        "size": 7031722
-      },
-      {
-        "version": "3.6.4",
-        "date": "2026-12-08T04:00:33Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.4/HGhubX_3.6.4_ios.ipa",
-        "size": 6889641
       }
     ]
   },
@@ -820,6 +820,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.8.0",
+        "date": "2026-12-09T17:41:43Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+        "size": 138657614
+      },
+      {
         "version": "1.7.0",
         "date": "2026-12-05T17:22:01Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
@@ -830,12 +836,6 @@
         "date": "2026-11-30T17:00:12Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
         "size": 136827035
-      },
-      {
-        "version": "1.5.0",
-        "date": "2026-11-29T19:30:15Z",
-        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.5.0/dsh-go-1.5.0-ios-unsigned.ipa",
-        "size": 134404222
       }
     ]
   },
@@ -848,22 +848,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "0.5.4",
+        "version": "0.5.5",
         "date": "2026-11-08T13:40:16Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.4-3042.ipa",
-        "size": 154965309
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.5-3045.ipa",
+        "size": 155268804
       },
       {
         "version": "0.5.4",
-        "date": "2026-11-09T11:54:14Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.4-3042.ipa",
-        "size": 154965309
+        "date": "2026-11-08T13:40:36Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.4-3043.ipa",
+        "size": 155268802
       },
       {
-        "version": "0.5.3",
-        "date": "2026-12-07T09:16:52Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
-        "size": 154916597
+        "version": "0.5.5",
+        "date": "2026-11-09T11:54:14Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.5-3045.ipa",
+        "size": 155268804
       }
     ]
   },

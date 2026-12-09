@@ -194,3 +194,7 @@ category = "utilities"
 [[app]]
 repo = "oilycn/Gnoix"
 category = "utilities"
+
+[[app]]
+repo = "pcgger/alink-apps-plus"
+category = "utilities"
