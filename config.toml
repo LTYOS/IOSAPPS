@@ -198,3 +198,11 @@ category = "utilities"
 [[app]]
 repo = "pcgger/alink-apps-plus"
 category = "utilities"
+
+[[app]]
+repo = "huaotem-bot/GeZi-downloader"
+category = "utilities"
+
+[[app]]
+repo = "atomsprout/vphone-windows"
+category = "utilities"

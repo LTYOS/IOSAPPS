@@ -6,32 +6,32 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.8.0",
-          "date": "2026-12-09T17:41:43Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-          "size": 138657614
+          "version": "1.0.21",
+          "date": "2026-12-10T11:03:27Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+          "size": 60809009
         },
         {
-          "version": "1.7.0",
-          "date": "2026-12-05T17:22:01Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
-          "size": 137297465
+          "version": "1.0.20",
+          "date": "2026-12-10T07:38:32Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
+          "size": 60749124
         },
         {
-          "version": "1.6.0",
-          "date": "2026-11-30T17:00:12Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.6.0/dsh-go-1.6.0-ios-unsigned.ipa",
-          "size": 136827035
+          "version": "1.0.19",
+          "date": "2026-12-09T04:03:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "size": 60729074
         }
       ]
     },
@@ -46,6 +46,12 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.7.3",
+          "date": "2026-12-10T10:48:56Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.3/HGhubX_3.7.3_ios.ipa",
+          "size": 7434351
+        },
+        {
           "version": "3.7.2",
           "date": "2026-12-09T17:21:06Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
@@ -56,42 +62,156 @@
           "date": "2026-12-09T14:15:27Z",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.1/HGhubX_3.7.1_ios.ipa",
           "size": 7002824
-        },
-        {
-          "version": "3.7.0",
-          "date": "2026-12-08T18:58:15Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.7.0/HGhubX_3.7.0_ios.ipa",
-          "size": 6956906
         }
       ]
     },
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "repo": "ios151/One-releases",
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.19",
-          "date": "2026-12-09T04:03:51Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074
+          "version": "2.0.1-25",
+          "date": "2026-12-10T03:11:36Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
+          "size": 1736669
         },
         {
-          "version": "1.0.18",
-          "date": "2026-12-07T08:37:50Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
-          "size": 60656020
+          "version": "2.0.0-24",
+          "date": "2026-12-07T21:33:52Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406
         },
         {
-          "version": "1.0.17",
-          "date": "2026-12-07T05:43:01Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.17-release/STV-1.0.17b18-unsigned.ipa",
-          "size": 60658759
+          "version": "1.7.2-23",
+          "date": "2026-12-04T17:49:08Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590
+        }
+      ]
+    },
+    {
+      "repo": "StikDebug/StikDebug",
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+      "iconURL": "",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:05:57Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-11-07T05:15:03Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629
+        }
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-10T01:14:53Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
+          "size": 138661208
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-12-09T17:41:43Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
+          "size": 138657614
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-12-05T17:22:01Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.7.0/dsh-go-1.7.0-ios-unsigned.ipa",
+          "size": 137297465
+        }
+      ]
+    },
+    {
+      "repo": "ios151/Insav-releases",
+      "name": "INSAV",
+      "bundleIdentifier": "com.ios151.insav",
+      "developerName": "ios151",
+      "subtitle": "INSAV 的安装包发布页（只发布 IPA，不含源码）",
+      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.insav.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.2-7",
+          "date": "2026-12-10T00:49:29Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
+          "size": 1641977
+        },
+        {
+          "version": "1.3.1-6",
+          "date": "2026-11-13T05:33:07Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
+          "size": 1634598
+        },
+        {
+          "version": "1.3.0-5",
+          "date": "2026-11-10T18:39:00Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
+          "size": 1630941
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:58:44Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+          "size": 68125948
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "size": 68041200
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
+          "size": 67997673
         }
       ]
     },
@@ -122,36 +242,6 @@
           "date": "2026-11-28T03:49:59Z",
           "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build11/Yingxia-1.8.13-build11-iOS16.2-NoJava-unsigned.ipa",
           "size": 113101106
-        }
-      ]
-    },
-    {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200
-        },
-        {
-          "version": "3.0.9",
-          "date": "2026-12-06T21:53:18Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.9/APP_3.0.9.ipa",
-          "size": 67997673
-        },
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:06:00Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.8/APP_3.0.8.ipa",
-          "size": 67946056
         }
       ]
     },
@@ -246,36 +336,6 @@
       ]
     },
     {
-      "repo": "ios151/One-releases",
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "developerName": "ios151",
-      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.0.0-24",
-          "date": "2026-12-07T21:33:52Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
-          "size": 1743406
-        },
-        {
-          "version": "1.7.2-23",
-          "date": "2026-12-04T17:49:08Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
-          "size": 1705590
-        },
-        {
-          "version": "1.7.1-22",
-          "date": "2026-11-04T16:15:28Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
-          "size": 1692085
-        }
-      ]
-    },
-    {
       "repo": "chenx-dust/FlClash-Patched",
       "name": "FlClash",
       "bundleIdentifier": "cc.chenx.flclash",
@@ -349,7 +409,7 @@
           "version": "1.3.33",
           "date": "2026-12-07T16:20:29Z",
           "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.33/Gnoix_v1.3.33.ipa",
-          "size": 27709247
+          "size": 27740342
         },
         {
           "version": "1.3.32",
@@ -816,36 +876,6 @@
       ]
     },
     {
-      "repo": "ios151/Insav-releases",
-      "name": "INSAV",
-      "bundleIdentifier": "com.ios151.insav",
-      "developerName": "ios151",
-      "subtitle": "INSAV 的安装包发布页（只发布 IPA，不含源码）",
-      "localizedDescription": "INSAV 的安装包发布页（只发布 IPA，不含源码）",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.insav.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.1-6",
-          "date": "2026-11-13T05:33:07Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
-          "size": 1634598
-        },
-        {
-          "version": "1.3.0-5",
-          "date": "2026-11-10T18:39:00Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
-          "size": 1630941
-        },
-        {
-          "version": "1.2.0-4",
-          "date": "2026-11-09T20:55:27Z",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.2.0-4/Insav-unsigned.ipa",
-          "size": 1523510
-        }
-      ]
-    },
-    {
       "repo": "Sami-Wali/ryP0",
       "name": "ryP0",
       "bundleIdentifier": "com.ry0.ryP0",
@@ -872,36 +902,6 @@
           "date": "2026-10-23T20:45:34Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
           "size": 14531954
-        }
-      ]
-    },
-    {
-      "repo": "StikDebug/StikDebug",
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug",
-      "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
-      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
-      "iconURL": "",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "date": "2026-11-08T22:05:57Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-11-07T05:15:03Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
-          "size": 16924629
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-10-30T03:02:00Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
-          "size": 16818331
         }
       ]
     },
