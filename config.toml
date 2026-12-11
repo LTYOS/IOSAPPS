@@ -206,3 +206,23 @@ category = "utilities"
 [[app]]
 repo = "atomsprout/vphone-windows"
 category = "utilities"
+
+[[app]]
+repo = "Sun-0306/dshmarket"
+category = "utilities"
+
+[[app]]
+repo = "polang233/dsh-plugin-index"
+category = "utilities"
+
+[[app]]
+repo = "obra/superpowers"
+category = "utilities"
+
+[[app]]
+repo = "kingcharleslzy-ai/dsh-purge"
+category = "utilities"
+
+[[app]]
+repo = "JuneYaooo/rea-video"
+category = "utilities"
