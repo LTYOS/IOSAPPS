@@ -226,3 +226,7 @@ category = "utilities"
 [[app]]
 repo = "JuneYaooo/rea-video"
 category = "utilities"
+
+[[app]]
+repo = "huami1314/Facet"
+category = "utilities"
