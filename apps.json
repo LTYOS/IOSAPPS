@@ -16,6 +16,12 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.9",
+          "date": "2026-12-13T10:22:09Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
+          "size": 966982
+        },
+        {
           "version": "0.1.5",
           "date": "2026-12-12T18:50:49Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
@@ -26,12 +32,96 @@
           "date": "2026-12-12T14:17:08Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.7/Facet_0.1.7.ipa",
           "size": 787925
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.27",
+          "date": "2026-12-13T05:18:51Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
+          "size": 61597025
         },
         {
-          "version": "0.1.5",
-          "date": "2026-12-12T13:28:20Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-          "size": 752452
+          "version": "1.0.26",
+          "date": "2026-12-12T10:13:48Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
+          "size": 61537895
+        },
+        {
+          "version": "1.0.24",
+          "date": "2026-12-12T08:38:34Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
+          "size": 61539155
+        }
+      ]
+    },
+    {
+      "repo": "Pilipala9919/MarcoMovie",
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie.tv",
+      "developerName": "Pilipala9919",
+      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "iconURL": "",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-13T01:35:22Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
+          "size": 4901180
+        },
+        {
+          "version": "0.8.11",
+          "date": "2026-12-10T01:24:30Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.11/MarcoMovie-0.8.11-ios-iphone-ipad-unsigned.ipa",
+          "size": 62473227
+        },
+        {
+          "version": "0.8.9",
+          "date": "2026-12-08T08:04:39Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.9/MarcoMovie-0.8.9-ios-iphone-ipad-unsigned.ipa",
+          "size": 62565560
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.4",
+          "date": "2026-12-13T00:17:10Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+          "size": 74743214
+        },
+        {
+          "version": "3.1.3",
+          "date": "2026-12-11T09:14:34Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+          "size": 68742842
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-11T04:35:49Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+          "size": 68500358
         }
       ]
     },
@@ -122,36 +212,6 @@
           "date": "2026-11-05T04:35:12Z",
           "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.4%2B1101/baka-5.2.4%2B1101-ios-unsigned.ipa",
           "size": 23708307
-        }
-      ]
-    },
-    {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.26",
-          "date": "2026-12-12T10:13:48Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-          "size": 61537895
-        },
-        {
-          "version": "1.0.24",
-          "date": "2026-12-12T08:38:34Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.24-release/STV-1.0.24b25-unsigned.ipa",
-          "size": 61539155
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-12T06:49:46Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.23-release/STV-1.0.23b24-unsigned.ipa",
-          "size": 61310730
         }
       ]
     },
@@ -276,36 +336,6 @@
       ]
     },
     {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-12-11T09:14:34Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-          "size": 68742842
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-12-11T04:35:49Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-          "size": 68500358
-        },
-        {
-          "version": "3.1.1",
-          "date": "2026-12-09T19:58:44Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
-          "size": 68125948
-        }
-      ]
-    },
-    {
       "repo": "81199000/DouDuo",
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
@@ -392,6 +422,24 @@
           "date": "2026-12-09T17:41:43Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
           "size": 138657614
+        }
+      ]
+    },
+    {
+      "repo": "copymuse/iReloc",
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "localizedDescription": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ireloc.ios.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016
         }
       ]
     },

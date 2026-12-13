@@ -230,3 +230,15 @@ category = "utilities"
 [[app]]
 repo = "huami1314/Facet"
 category = "utilities"
+
+[[app]]
+repo = "cmliu/edgetunnel"
+category = "utilities"
+
+[[app]]
+repo = "copymuse/iReloc"
+category = "utilities"
+
+[[app]]
+repo = "Pilipala9919/MarcoMovie"
+category = "utilities"
