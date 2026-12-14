@@ -56,10 +56,6 @@ repo = "Kianuni/Camlo"
 category = "utilities"
 
 [[app]]
-repo = "jackherex/duanjuzhijia-down-ios"
-category = "utilities"
-
-[[app]]
 repo = "LinkPass888/Kazumi-Swift"
 category = "utilities"
 
