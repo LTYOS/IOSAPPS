@@ -6,6 +6,246 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "81199000/DouDuo",
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-14T19:19:16Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-12-14T17:51:55Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
+          "size": 22942203
+        },
+        {
+          "version": "3.0.0",
+          "date": "2026-12-14T16:28:53Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.0/DouDuo-3.0.0-unsigned.ipa",
+          "size": 22947286
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T18:51:24Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "size": 74997979
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "size": 74832004
+        },
+        {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:32:23Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "size": 74804412
+        }
+      ]
+    },
+    {
+      "repo": "Pilipala9919/MarcoMovie",
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.13",
+          "date": "2026-12-14T18:46:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
+          "size": 62665047
+        },
+        {
+          "version": "0.8.12",
+          "date": "2026-12-14T08:33:33Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.12/MarcoMovie-0.8.12-ios-iphone-ipad-unsigned.ipa",
+          "size": 62500967
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-13T01:35:22Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
+          "size": 4901180
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.32",
+          "date": "2026-12-14T18:45:46Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+          "size": 62514322
+        },
+        {
+          "version": "1.0.31",
+          "date": "2026-12-14T14:34:02Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.31-release/STV-1.0.31b32-unsigned.ipa",
+          "size": 62518426
+        },
+        {
+          "version": "1.0.30",
+          "date": "2026-12-14T08:49:56Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+          "size": 61753884
+        }
+      ]
+    },
+    {
+      "repo": "huami1314/Facet",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-14T12:46:40Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-14T10:12:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
+          "size": 1549340
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1545858
+        }
+      ]
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.17.0",
+          "date": "2026-12-14T12:26:58Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
+          "size": 19292845
+        },
+        {
+          "version": "0.16.1",
+          "date": "2026-12-07T17:03:44Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
+          "size": 15545295
+        },
+        {
+          "version": "0.16.0",
+          "date": "2026-12-07T13:01:58Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+          "size": 15463896
+        }
+      ]
+    },
+    {
+      "repo": "oilycn/Gnoix",
+      "name": "Gnoix",
+      "bundleIdentifier": "cn.oily.gnoix",
+      "developerName": "oilycn",
+      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.34",
+          "date": "2026-12-14T09:26:02Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.34/Gnoix_v1.3.34.ipa",
+          "size": 28394748
+        },
+        {
+          "version": "1.3.33",
+          "date": "2026-12-07T16:20:29Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.33/Gnoix_v1.3.33.ipa",
+          "size": 28231820
+        },
+        {
+          "version": "1.3.32",
+          "date": "2026-12-04T12:09:38Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.32/Gnoix_v1.3.32.ipa",
+          "size": 27512377
+        }
+      ]
+    },
+    {
+      "repo": "ios151/One-releases",
+      "name": "One",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.1.2-29",
+          "date": "2026-12-14T03:28:49Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
+          "size": 1667780
+        },
+        {
+          "version": "2.1.1-28",
+          "date": "2026-12-14T01:15:03Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867
+        },
+        {
+          "version": "2.1.0-27",
+          "date": "2026-12-13T22:25:32Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902
+        }
+      ]
+    },
+    {
       "repo": "LiveContainer/LiveContainer",
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -32,66 +272,6 @@
           "date": "2026-02-27T04:18:41Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
           "size": 34811049
-        }
-      ]
-    },
-    {
-      "repo": "ios151/One-releases",
-      "name": "One",
-      "bundleIdentifier": "com.ios151.one",
-      "developerName": "ios151",
-      "subtitle": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "localizedDescription": "One 的安装包发布页（只发布 IPA，不含源码）",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.ios151.one.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.1.1-28",
-          "date": "2026-12-14T01:15:03Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
-          "size": 1671867
-        },
-        {
-          "version": "2.1.0-27",
-          "date": "2026-12-13T22:25:32Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
-          "size": 1667902
-        },
-        {
-          "version": "2.0.2-26",
-          "date": "2026-12-13T17:15:25Z",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
-          "size": 1585141
-        }
-      ]
-    },
-    {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832004
-        },
-        {
-          "version": "3.1.5",
-          "date": "2026-12-13T16:32:23Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-          "size": 74804412
-        },
-        {
-          "version": "3.1.4",
-          "date": "2026-12-13T00:17:10Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
-          "size": 74743214
         }
       ]
     },
@@ -126,66 +306,6 @@
       ]
     },
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.28",
-          "date": "2026-12-13T15:56:56Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "size": 61604786
-        },
-        {
-          "version": "1.0.27",
-          "date": "2026-12-13T05:18:51Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.27-release/STV-1.0.27b28-unsigned.ipa",
-          "size": 61597025
-        },
-        {
-          "version": "1.0.26",
-          "date": "2026-12-12T10:13:48Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.26-release/STV-1.0.26b27-unsigned.ipa",
-          "size": 61537895
-        }
-      ]
-    },
-    {
-      "repo": "huami1314/Facet",
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.10",
-          "date": "2026-12-13T14:09:45Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
-          "size": 980404
-        },
-        {
-          "version": "0.1.9",
-          "date": "2026-12-13T10:22:09Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.9/Facet_0.1.9.ipa",
-          "size": 966982
-        },
-        {
-          "version": "0.1.5",
-          "date": "2026-12-12T18:50:49Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.8/Facet_0.1.5.ipa",
-          "size": 820975
-        }
-      ]
-    },
-    {
       "repo": "Predidit/Kazumi",
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
@@ -212,36 +332,6 @@
           "date": "2026-12-06T14:02:10Z",
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
           "size": 30473508
-        }
-      ]
-    },
-    {
-      "repo": "Pilipala9919/MarcoMovie",
-      "name": "Marco Movie",
-      "bundleIdentifier": "com.pilipala.marcoMovie.tv",
-      "developerName": "Pilipala9919",
-      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "iconURL": "",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-13T01:35:22Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.1/MarcoMovie-0.2.1-appletv-unsigned.ipa",
-          "size": 4901180
-        },
-        {
-          "version": "0.8.11",
-          "date": "2026-12-10T01:24:30Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.11/MarcoMovie-0.8.11-ios-iphone-ipad-unsigned.ipa",
-          "size": 62473227
-        },
-        {
-          "version": "0.8.9",
-          "date": "2026-12-08T08:04:39Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.9/MarcoMovie-0.8.9-ios-iphone-ipad-unsigned.ipa",
-          "size": 62565560
         }
       ]
     },
@@ -456,36 +546,6 @@
       ]
     },
     {
-      "repo": "81199000/DouDuo",
-      "name": "抖多",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:36Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
-          "size": 22719774
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:06Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
-          "size": 22620807
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-06T18:53:29Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
-          "size": 22110375
-        }
-      ]
-    },
-    {
       "repo": "81199000/GuoDuo",
       "name": "果多",
       "bundleIdentifier": "me.rrmm.hongguo",
@@ -654,66 +714,6 @@
       ]
     },
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "name": "HentaiPark",
-      "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.16.1",
-          "date": "2026-12-07T17:03:44Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-          "size": 15545295
-        },
-        {
-          "version": "0.16.0",
-          "date": "2026-12-07T13:01:58Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.0/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
-          "size": 15463896
-        },
-        {
-          "version": "0.15.6",
-          "date": "2026-12-05T19:42:57Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.15.6/HentaiPark-0.15.6-87-ios-arm64-unsigned.ipa",
-          "size": 18053575
-        }
-      ]
-    },
-    {
-      "repo": "oilycn/Gnoix",
-      "name": "Gnoix",
-      "bundleIdentifier": "cn.oily.gnoix",
-      "developerName": "oilycn",
-      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.33",
-          "date": "2026-12-07T16:20:29Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.33/Gnoix_v1.3.33.ipa",
-          "size": 28231820
-        },
-        {
-          "version": "1.3.32",
-          "date": "2026-12-04T12:09:38Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.32/Gnoix_v1.3.32.ipa",
-          "size": 27512377
-        },
-        {
-          "version": "1.3.31",
-          "date": "2026-12-04T08:53:09Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.31/Gnoix_v1.3.31.ipa",
-          "size": 15555774
-        }
-      ]
-    },
-    {
       "repo": "coflyn/Mori",
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
@@ -786,8 +786,8 @@
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261214.349cc31-ios-unsigned.ipa",
-          "size": 55158878
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261215.f6175eb-ios-unsigned.ipa",
+          "size": 55190516
         },
         {
           "version": "2.0.6",
