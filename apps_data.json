@@ -10,8 +10,8 @@
       {
         "version": "2.0.7",
         "date": "2026-12-02T17:48:08Z",
-        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261216.89177e8-ios-unsigned.ipa",
-        "size": 55192335
+        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261217.2c64148-ios-unsigned.ipa",
+        "size": 55234695
       },
       {
         "version": "2.0.6",
@@ -456,6 +456,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.0",
+        "date": "2026-12-16T19:19:13Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+        "size": 75200140
+      },
+      {
         "version": "3.1.9",
         "date": "2026-12-15T19:09:24Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
@@ -466,12 +472,6 @@
         "date": "2026-12-15T01:49:10Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.8/APP_3.1.8.ipa",
         "size": 74982730
-      },
-      {
-        "version": "3.1.7",
-        "date": "2026-12-14T18:51:24Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
-        "size": 74997979
       }
     ]
   },
@@ -484,6 +484,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "4.9.0",
+        "date": "2026-12-16T23:25:27Z",
+        "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+        "size": 2293453
+      },
+      {
         "version": "4.8.0",
         "date": "2026-12-04T23:22:24Z",
         "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
@@ -494,12 +500,6 @@
         "date": "2026-11-28T23:53:24Z",
         "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
         "size": 2257092
-      },
-      {
-        "version": "4.6.1",
-        "date": "2026-11-20T23:42:35Z",
-        "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.6.1/Mori-v4.6.1-iOS-Unsigned.ipa",
-        "size": 2214932
       }
     ]
   },
