@@ -12,19 +12,11 @@ repo = "Sle2p/AniCh"
 category = "utilities"
 
 [[app]]
-repo = "ios151/One-releases"
-category = "utilities"
-
-[[app]]
 repo = "my-name-is-alan/iDuanJu"
 category = "utilities"
 
 [[app]]
 repo = "zxsos/HGhubX"
-category = "utilities"
-
-[[app]]
-repo = "ios151/Insav-releases"
 category = "utilities"
 
 [[app]]
@@ -237,4 +229,8 @@ category = "utilities"
 
 [[app]]
 repo = "Pilipala9919/MarcoMovie"
+category = "utilities"
+
+[[app]]
+repo = "morluto/rea"
 category = "utilities"
