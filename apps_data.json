@@ -36,6 +36,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.5.31",
+        "date": "2026-12-16T05:56:05Z",
+        "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+        "size": 41666992
+      },
+      {
         "version": "1.5.30",
         "date": "2026-12-15T04:23:25Z",
         "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
@@ -46,12 +52,6 @@
         "date": "2026-12-03T00:07:41Z",
         "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
         "size": 41583725
-      },
-      {
-        "version": "1.5.28",
-        "date": "2026-11-27T01:01:29Z",
-        "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.28/anich-ios-no_sign-1.5.28.ipa",
-        "size": 41232889
       }
     ]
   },
@@ -64,22 +64,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.36",
+        "date": "2026-12-16T11:47:10Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+        "size": 55789135
+      },
+      {
+        "version": "1.0.35",
+        "date": "2026-12-16T09:15:43Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
+        "size": 55745077
+      },
+      {
         "version": "1.0.34",
         "date": "2026-12-15T12:42:01Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
         "size": 55438470
-      },
-      {
-        "version": "1.0.33",
-        "date": "2026-12-15T10:24:05Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.33-release/STV-1.0.33b34-unsigned.ipa",
-        "size": 62567903
-      },
-      {
-        "version": "1.0.32",
-        "date": "2026-12-14T18:45:46Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
-        "size": 62514322
       }
     ]
   },
@@ -316,6 +316,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.0",
+        "date": "2026-12-16T09:38:22Z",
+        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+        "size": 20629713
+      },
+      {
         "version": "3.1.10",
         "date": "2026-12-12T07:24:26Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
@@ -326,12 +332,6 @@
         "date": "2026-12-08T09:08:42Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
         "size": 21430046
-      },
-      {
-        "version": "3.1.8",
-        "date": "2026-12-07T16:28:35Z",
-        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
-        "size": 21469654
       }
     ]
   },
@@ -344,6 +344,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.4.0",
+        "date": "2026-12-16T06:07:23Z",
+        "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+        "size": 17399661
+      },
+      {
         "version": "3.3.0",
         "date": "2026-12-10T01:26:49Z",
         "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
@@ -354,12 +360,6 @@
         "date": "2026-11-08T22:05:57Z",
         "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
         "size": 16924687
-      },
-      {
-        "version": "3.2.1",
-        "date": "2026-11-07T05:15:03Z",
-        "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
-        "size": 16924629
       }
     ]
   },
@@ -624,6 +624,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.11",
+        "date": "2026-12-16T03:08:01Z",
+        "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+        "size": 7104594
+      },
+      {
         "version": "1.0.10",
         "date": "2026-12-15T08:44:23Z",
         "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
@@ -634,12 +640,6 @@
         "date": "2026-12-12T13:21:44Z",
         "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
         "size": 7088180
-      },
-      {
-        "version": "1.0.8",
-        "date": "2026-11-28T02:48:12Z",
-        "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-        "size": 7081576
       }
     ]
   },
@@ -652,6 +652,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.9.13",
+        "date": "2026-12-16T06:28:23Z",
+        "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.13/FlClash-0.9.13-ios-arm64-unsigned.ipa",
+        "size": 89315020
+      },
+      {
         "version": "0.9.12",
         "date": "2026-12-07T18:14:15Z",
         "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
@@ -662,12 +668,6 @@
         "date": "2026-11-27T17:03:48Z",
         "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.11/FlClash-0.9.11-ios-arm64-unsigned.ipa",
         "size": 89183515
-      },
-      {
-        "version": "0.9.10",
-        "date": "2026-11-16T14:41:43Z",
-        "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.10/FlClash-0.9.10-ios-arm64-unsigned.ipa",
-        "size": 88900457
       }
     ]
   },
@@ -736,6 +736,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.0.4",
+        "date": "2026-12-16T05:03:28Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
+        "size": 22993980
+      },
+      {
         "version": "3.0.3",
         "date": "2026-12-15T07:51:54Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.3/DouDuo-3.0.3-unsigned.ipa",
@@ -746,12 +752,6 @@
         "date": "2026-12-14T19:19:16Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.2/DouDuo-3.0.2-unsigned.ipa",
         "size": 22953125
-      },
-      {
-        "version": "3.0.1",
-        "date": "2026-12-14T17:51:55Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.1/DouDuo-3.0.1-unsigned.ipa",
-        "size": 22942203
       }
     ]
   },
@@ -820,6 +820,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.17.2",
+        "date": "2026-12-16T10:14:06Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
+        "size": 19575055
+      },
+      {
         "version": "0.17.1",
         "date": "2026-12-15T05:45:09Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
@@ -830,12 +836,6 @@
         "date": "2026-12-14T12:26:58Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.0/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
         "size": 19292845
-      },
-      {
-        "version": "0.16.1",
-        "date": "2026-12-07T17:03:44Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.16.1/HentaiPark-0.16.1-90-ios-arm64-unsigned.ipa",
-        "size": 15545295
       }
     ]
   },
@@ -876,6 +876,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.3.36",
+        "date": "2026-12-16T15:29:04Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.36/Gnoix_v1.3.36.ipa",
+        "size": 40362640
+      },
+      {
         "version": "1.3.35",
         "date": "2026-12-15T03:31:46Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.35/Gnoix_v1.3.35.ipa",
@@ -886,12 +892,6 @@
         "date": "2026-12-14T09:26:02Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.34/Gnoix_v1.3.34.ipa",
         "size": 28394748
-      },
-      {
-        "version": "1.3.33",
-        "date": "2026-12-07T16:20:29Z",
-        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.33/Gnoix_v1.3.33.ipa",
-        "size": 28231820
       }
     ]
   },
@@ -904,22 +904,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.2.5",
+        "date": "2026-12-16T08:44:08Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+        "size": 1621341
+      },
+      {
+        "version": "0.2.4",
+        "date": "2026-12-16T08:26:25Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+        "size": 1620319
+      },
+      {
         "version": "0.2.3",
         "date": "2026-12-14T12:46:40Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
         "size": 1597951
-      },
-      {
-        "version": "0.2.2",
-        "date": "2026-12-14T10:12:54Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.2/Facet_0.2.2.ipa",
-        "size": 1549340
-      },
-      {
-        "version": "0.2.1",
-        "date": "2026-12-14T05:15:38Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
-        "size": 1545858
       }
     ]
   },
@@ -958,12 +958,56 @@
         "date": "2026-12-15T03:32:01Z",
         "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.14/MarcoMovie-0.8.14-ios-iphone-ipad-unsigned.ipa",
         "size": 62732013
+      }
+    ]
+  },
+  {
+    "repo": "PIE-xu/WCDuoGlass",
+    "bundle_id": "com.example.wcduoglass",
+    "name": "微信玻璃开关",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.wcduoglass.png",
+    "subtitle": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "1.0.2",
+        "date": "2026-12-07T13:01:58Z",
+        "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.2/WCDuoGlass-1.0.2.ipa",
+        "size": 677731
       },
       {
-        "version": "0.8.13",
-        "date": "2026-12-14T18:46:14Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.13/MarcoMovie-0.8.13-ios-iphone-ipad-unsigned.ipa",
-        "size": 62665047
+        "version": "1.0.1",
+        "date": "2026-12-05T16:01:42Z",
+        "downloadURL": "https://github.com/PIE-xu/WCDuoGlass/releases/download/v1.0.0/WCDuoGlass-1.0.1.ipa",
+        "size": 186576
+      }
+    ]
+  },
+  {
+    "repo": "Alex0510/ipadn",
+    "bundle_id": "com.local.ipadn",
+    "name": "iPadn",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
+    "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原生安装。",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "2.4.8",
+        "date": "2026-12-16T16:37:41Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.8/iPadn-2.4.8.ipa",
+        "size": 55074671
+      },
+      {
+        "version": "2.4.7",
+        "date": "2026-12-14T15:53:38Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.7/iPadn-2.4.7.ipa",
+        "size": 55044545
+      },
+      {
+        "version": "2.4.6",
+        "date": "2026-12-13T15:30:30Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.6/iPadn-2.4.6.ipa",
+        "size": 55056188
       }
     ]
   }

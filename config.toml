@@ -234,3 +234,23 @@ category = "utilities"
 [[app]]
 repo = "morluto/rea"
 category = "utilities"
+
+[[app]]
+repo = "erick-hj010/vpngate-auto-sub"
+category = "utilities"
+
+[[app]]
+repo = "PIE-xu/WCDuoGlass"
+category = "utilities"
+
+[[app]]
+repo = "iodefog/VipVideo"
+category = "utilities"
+
+[[app]]
+repo = "Alex0510/ipadn"
+category = "utilities"
+
+[[app]]
+repo = "clash-verge/clash-verge.github.io"
+category = "utilities"
