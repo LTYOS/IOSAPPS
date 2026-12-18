@@ -652,6 +652,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.9.15",
+        "date": "2026-12-18T18:09:27Z",
+        "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.15/FlClash-0.9.15-ios-arm64-unsigned.ipa",
+        "size": 89511515
+      },
+      {
         "version": "0.9.14",
         "date": "2026-12-17T13:14:39Z",
         "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.14/FlClash-0.9.14-ios-arm64-unsigned.ipa",
@@ -662,12 +668,6 @@
         "date": "2026-12-16T06:28:23Z",
         "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.13/FlClash-0.9.13-ios-arm64-unsigned.ipa",
         "size": 89315020
-      },
-      {
-        "version": "0.9.12",
-        "date": "2026-12-07T18:14:15Z",
-        "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
-        "size": 89228470
       }
     ]
   },

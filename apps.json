@@ -6,6 +6,36 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "chenx-dust/FlClash-Patched",
+      "name": "FlClash",
+      "bundleIdentifier": "cc.chenx.flclash",
+      "developerName": "chenx-dust",
+      "subtitle": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
+      "localizedDescription": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cc.chenx.flclash.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.15",
+          "date": "2026-12-18T18:09:27Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.15/FlClash-0.9.15-ios-arm64-unsigned.ipa",
+          "size": 89511515
+        },
+        {
+          "version": "0.9.14",
+          "date": "2026-12-17T13:14:39Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.14/FlClash-0.9.14-ios-arm64-unsigned.ipa",
+          "size": 89476156
+        },
+        {
+          "version": "0.9.13",
+          "date": "2026-12-16T06:28:23Z",
+          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.13/FlClash-0.9.13-ios-arm64-unsigned.ipa",
+          "size": 89315020
+        }
+      ]
+    },
+    {
       "repo": "LiveContainer/LiveContainer",
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -326,36 +356,6 @@
           "date": "2026-12-03T02:02:04Z",
           "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build12/Yingxia-1.8.13-build12-iOS16.2-NoJava-unsigned.ipa",
           "size": 113447322
-        }
-      ]
-    },
-    {
-      "repo": "chenx-dust/FlClash-Patched",
-      "name": "FlClash",
-      "bundleIdentifier": "cc.chenx.flclash",
-      "developerName": "chenx-dust",
-      "subtitle": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
-      "localizedDescription": "Fork of FlClash. A multi-platform proxy client based on mihomo, simple and easy to use, open-source and ad-free.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cc.chenx.flclash.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.9.14",
-          "date": "2026-12-17T13:14:39Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.14/FlClash-0.9.14-ios-arm64-unsigned.ipa",
-          "size": 89476156
-        },
-        {
-          "version": "0.9.13",
-          "date": "2026-12-16T06:28:23Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.13/FlClash-0.9.13-ios-arm64-unsigned.ipa",
-          "size": 89315020
-        },
-        {
-          "version": "0.9.12",
-          "date": "2026-12-07T18:14:15Z",
-          "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
-          "size": 89228470
         }
       ]
     },
