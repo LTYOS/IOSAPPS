@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "lmentor/tvbox-silicon",
+      "name": "Yingxia",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "lmentor",
+      "subtitle": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
+      "localizedDescription": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jo32.yingxia.ios.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.8.13",
+          "date": "2026-12-18T02:06:13Z",
+          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build14/Yingxia-1.8.13-build14-iOS16.2-NoJava-unsigned.ipa",
+          "size": 114368712
+        },
+        {
+          "version": "1.8.13",
+          "date": "2026-12-09T02:02:07Z",
+          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
+          "size": 113614132
+        },
+        {
+          "version": "1.8.13",
+          "date": "2026-12-03T02:02:04Z",
+          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build12/Yingxia-1.8.13-build12-iOS16.2-NoJava-unsigned.ipa",
+          "size": 113447322
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:47:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:59:40Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+          "size": 75207197
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:19:13Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+          "size": 75200140
+        }
+      ]
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
@@ -92,36 +152,6 @@
           "date": "2026-12-07T18:14:15Z",
           "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
           "size": 89228470
-        }
-      ]
-    },
-    {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:59:40Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
-          "size": 75207197
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:19:13Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-          "size": 75200140
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:09:24Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
-          "size": 75021634
         }
       ]
     },
@@ -704,36 +734,6 @@
           "date": "2026-12-10T12:20:10Z",
           "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
           "size": 6845016
-        }
-      ]
-    },
-    {
-      "repo": "lmentor/tvbox-silicon",
-      "name": "Yingxia",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "lmentor",
-      "subtitle": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
-      "localizedDescription": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jo32.yingxia.ios.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.8.13",
-          "date": "2026-12-09T02:02:07Z",
-          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
-          "size": 113614132
-        },
-        {
-          "version": "1.8.13",
-          "date": "2026-12-03T02:02:04Z",
-          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build12/Yingxia-1.8.13-build12-iOS16.2-NoJava-unsigned.ipa",
-          "size": 113447322
-        },
-        {
-          "version": "1.8.13",
-          "date": "2026-11-28T03:49:59Z",
-          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build11/Yingxia-1.8.13-build11-iOS16.2-NoJava-unsigned.ipa",
-          "size": 113101106
         }
       ]
     },
