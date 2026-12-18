@@ -6,6 +6,150 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "LiveContainer/LiveContainer",
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.kdt.livecontainer.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-18T16:08:57Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22029601
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
+          "size": 35403538
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
+          "size": 34811049
+        }
+      ]
+    },
+    {
+      "repo": "Pilipala9919/MarcoMovie",
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.17",
+          "date": "2026-12-18T16:05:21Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
+          "size": 65580008
+        },
+        {
+          "version": "0.8.16",
+          "date": "2026-12-18T09:15:16Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.16/MarcoMovie-0.8.16-ios-iphone-ipad-unsigned.ipa",
+          "size": 65462419
+        }
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-18T16:02:48Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+          "size": 170492291
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "size": 167368416
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-15T20:36:54Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+          "size": 166595323
+        }
+      ]
+    },
+    {
+      "repo": "Alex0510/ipadn",
+      "name": "iPadn",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
+      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-18T15:17:46Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+          "size": 55218743
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-18T14:22:47Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+          "size": 55194096
+        },
+        {
+          "version": "2.4.9",
+          "date": "2026-12-17T14:51:07Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
+          "size": 55122374
+        }
+      ]
+    },
+    {
+      "repo": "pxx917144686/APP",
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-18T14:55:37Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+          "size": 75418082
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:47:00Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
+          "size": 75436904
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:59:40Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
+          "size": 75207197
+        }
+      ]
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
@@ -62,24 +206,6 @@
           "date": "2026-11-08T13:40:36Z",
           "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.5-3047.ipa",
           "size": 156220183
-        }
-      ]
-    },
-    {
-      "repo": "Pilipala9919/MarcoMovie",
-      "name": "Marco Movie",
-      "bundleIdentifier": "com.pilipala.marcoMovie",
-      "developerName": "Pilipala9919",
-      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.8.16",
-          "date": "2026-12-18T09:15:16Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.16/MarcoMovie-0.8.16-ios-iphone-ipad-unsigned.ipa",
-          "size": 65462419
         }
       ]
     },
@@ -204,66 +330,6 @@
       ]
     },
     {
-      "repo": "pxx917144686/APP",
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pxx917144686.App.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "date": "2026-12-18T00:47:00Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
-          "size": 75436904
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:59:40Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
-          "size": 75207197
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:19:13Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-          "size": 75200140
-        }
-      ]
-    },
-    {
-      "repo": "Alex0510/ipadn",
-      "name": "iPadn",
-      "bundleIdentifier": "com.local.ipadn",
-      "developerName": "Alex0510",
-      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.4.9",
-          "date": "2026-12-17T14:51:07Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
-          "size": 55122374
-        },
-        {
-          "version": "2.4.8",
-          "date": "2026-12-16T16:37:41Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.8/iPadn-2.4.8.ipa",
-          "size": 55074671
-        },
-        {
-          "version": "2.4.7",
-          "date": "2026-12-14T15:53:38Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.7/iPadn-2.4.7.ipa",
-          "size": 55044545
-        }
-      ]
-    },
-    {
       "repo": "chenx-dust/FlClash-Patched",
       "name": "FlClash",
       "bundleIdentifier": "cc.chenx.flclash",
@@ -290,36 +356,6 @@
           "date": "2026-12-07T18:14:15Z",
           "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.12/FlClash-0.9.12-ios-arm64-unsigned.ipa",
           "size": 89228470
-        }
-      ]
-    },
-    {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17T08:08:35Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-12-15T20:36:54Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323
-        },
-        {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049
         }
       ]
     },
@@ -560,36 +596,6 @@
           "date": "2026-12-12T13:21:44Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
           "size": 7088180
-        }
-      ]
-    },
-    {
-      "repo": "LiveContainer/LiveContainer",
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "subtitle": "Run iOS apps without actually installing them!",
-      "localizedDescription": "Run iOS apps without actually installing them!",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.kdt.livecontainer.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "nightly",
-          "date": "2026-12-14T02:54:46Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22030240
-        },
-        {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
-          "size": 35403538
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
-          "size": 34811049
         }
       ]
     },

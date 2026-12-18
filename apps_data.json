@@ -233,9 +233,9 @@
     "versions": [
       {
         "version": "nightly",
-        "date": "2026-12-14T02:54:46Z",
+        "date": "2026-12-18T16:08:57Z",
         "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-        "size": 22030240
+        "size": 22029601
       },
       {
         "version": "3.8.0",
@@ -456,6 +456,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.3",
+        "date": "2026-12-18T14:55:37Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+        "size": 75418082
+      },
+      {
         "version": "3.2.2",
         "date": "2026-12-18T00:47:00Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.2/APP_3.2.2.ipa",
@@ -466,12 +472,6 @@
         "date": "2026-12-17T12:59:40Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
         "size": 75207197
-      },
-      {
-        "version": "3.2.0",
-        "date": "2026-12-16T19:19:13Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
-        "size": 75200140
       }
     ]
   },
@@ -764,6 +764,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.1.1",
+        "date": "2026-12-18T16:02:48Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+        "size": 170492291
+      },
+      {
         "version": "2.1.0",
         "date": "2026-12-17T08:08:35Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
@@ -774,12 +780,6 @@
         "date": "2026-12-15T20:36:54Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
         "size": 166595323
-      },
-      {
-        "version": "1.9.2",
-        "date": "2026-12-13T19:56:03Z",
-        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-        "size": 159356049
       }
     ]
   },
@@ -948,6 +948,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.8.17",
+        "date": "2026-12-18T16:05:21Z",
+        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
+        "size": 65580008
+      },
+      {
         "version": "0.8.16",
         "date": "2026-12-18T09:15:16Z",
         "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.16/MarcoMovie-0.8.16-ios-iphone-ipad-unsigned.ipa",
@@ -986,22 +992,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.5.1",
+        "date": "2026-12-18T15:17:46Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+        "size": 55218743
+      },
+      {
+        "version": "2.5.0",
+        "date": "2026-12-18T14:22:47Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
+        "size": 55194096
+      },
+      {
         "version": "2.4.9",
         "date": "2026-12-17T14:51:07Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
         "size": 55122374
-      },
-      {
-        "version": "2.4.8",
-        "date": "2026-12-16T16:37:41Z",
-        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.8/iPadn-2.4.8.ipa",
-        "size": 55074671
-      },
-      {
-        "version": "2.4.7",
-        "date": "2026-12-14T15:53:38Z",
-        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.7/iPadn-2.4.7.ipa",
-        "size": 55044545
       }
     ]
   }
