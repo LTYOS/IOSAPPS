@@ -764,6 +764,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.1.2",
+        "date": "2026-12-19T00:58:31Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+        "size": 170557456
+      },
+      {
         "version": "2.1.1",
         "date": "2026-12-18T16:02:48Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
@@ -774,12 +780,6 @@
         "date": "2026-12-17T08:08:35Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
         "size": 167368416
-      },
-      {
-        "version": "2.0.0",
-        "date": "2026-12-15T20:36:54Z",
-        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-        "size": 166595323
       }
     ]
   },
