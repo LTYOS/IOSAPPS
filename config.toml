@@ -254,3 +254,11 @@ category = "utilities"
 [[app]]
 repo = "clash-verge/clash-verge.github.io"
 category = "utilities"
+
+[[app]]
+repo = "storytold/craft-anything"
+category = "utilities"
+
+[[app]]
+repo = "popo-pojia/pojia-public"
+category = "utilities"
