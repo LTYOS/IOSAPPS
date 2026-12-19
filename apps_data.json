@@ -36,6 +36,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.5.32",
+        "date": "2026-12-19T13:42:45Z",
+        "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+        "size": 41738581
+      },
+      {
         "version": "1.5.31",
         "date": "2026-12-16T05:56:05Z",
         "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
@@ -46,12 +52,6 @@
         "date": "2026-12-15T04:23:25Z",
         "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
         "size": 25307024
-      },
-      {
-        "version": "1.5.29",
-        "date": "2026-12-03T00:07:41Z",
-        "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
-        "size": 41583725
       }
     ]
   },
@@ -992,6 +992,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.5.2",
+        "date": "2026-12-19T15:02:59Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
+        "size": 59420689
+      },
+      {
         "version": "2.5.1",
         "date": "2026-12-18T15:17:46Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
@@ -1002,12 +1008,6 @@
         "date": "2026-12-18T14:22:47Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.0/iPadn-2.5.0.ipa",
         "size": 55194096
-      },
-      {
-        "version": "2.4.9",
-        "date": "2026-12-17T14:51:07Z",
-        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
-        "size": 55122374
       }
     ]
   }

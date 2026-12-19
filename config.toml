@@ -262,3 +262,7 @@ category = "utilities"
 [[app]]
 repo = "popo-pojia/pojia-public"
 category = "utilities"
+
+[[app]]
+repo = "CallMeGuLab/dsh-purge-safe"
+category = "utilities"
