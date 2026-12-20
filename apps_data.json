@@ -736,6 +736,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.1.0",
+        "date": "2026-12-20T07:19:57Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+        "size": 24535315
+      },
+      {
         "version": "3.0.6",
         "date": "2026-12-19T04:20:14Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.6/DouDuo-3.0.6-unsigned.ipa",
@@ -746,12 +752,6 @@
         "date": "2026-12-18T07:54:37Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.5/DouDuo-3.0.5-unsigned.ipa",
         "size": 22991448
-      },
-      {
-        "version": "3.0.4",
-        "date": "2026-12-16T05:03:28Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.0.4/DouDuo-3.0.4-unsigned.ipa",
-        "size": 22993980
       }
     ]
   },
@@ -792,22 +792,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "0.5.5",
-        "date": "2026-12-18T09:58:52Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
-        "size": 156220183
+        "version": "0.5.7",
+        "date": "2026-11-08T13:40:16Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.7-3100.ipa",
+        "size": 156347259
       },
       {
         "version": "0.5.6",
-        "date": "2026-11-08T13:40:16Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.6-3050.ipa",
-        "size": 156220181
+        "date": "2026-11-08T13:40:36Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.6-3093.ipa",
+        "size": 156347264
       },
       {
-        "version": "0.5.5",
-        "date": "2026-11-08T13:40:36Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.5-3047.ipa",
-        "size": 156220183
+        "version": "0.5.7",
+        "date": "2026-11-09T11:54:14Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.7-3100.ipa",
+        "size": 156347259
       }
     ]
   },
@@ -820,6 +820,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.17.5",
+        "date": "2026-12-20T03:45:34Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
+        "size": 20459956
+      },
+      {
         "version": "0.17.4",
         "date": "2026-12-18T10:06:04Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.4/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
@@ -830,12 +836,6 @@
         "date": "2026-12-17T17:56:46Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.3/HentaiPark-0.17.3-94-ios-arm64-unsigned.ipa",
         "size": 19834861
-      },
-      {
-        "version": "0.17.2",
-        "date": "2026-12-16T10:14:06Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
-        "size": 19575055
       }
     ]
   },
@@ -879,7 +879,7 @@
         "version": "1.3.37",
         "date": "2026-12-20T03:11:00Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.37/Gnoix_v1.3.37.ipa",
-        "size": 19535517
+        "size": 19549812
       },
       {
         "version": "1.3.36",
