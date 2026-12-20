@@ -64,6 +64,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.37",
+        "date": "2026-12-20T19:11:12Z",
+        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+        "size": 55802529
+      },
+      {
         "version": "1.0.36",
         "date": "2026-12-16T11:47:10Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
@@ -74,12 +80,6 @@
         "date": "2026-12-16T09:15:43Z",
         "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
         "size": 55745077
-      },
-      {
-        "version": "1.0.34",
-        "date": "2026-12-15T12:42:01Z",
-        "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-        "size": 55438470
       }
     ]
   },
@@ -904,6 +904,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.2.6",
+        "date": "2026-12-20T17:15:54Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+        "size": 2621336
+      },
+      {
         "version": "0.2.5",
         "date": "2026-12-16T08:44:08Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
@@ -914,12 +920,6 @@
         "date": "2026-12-16T08:26:25Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
         "size": 1620319
-      },
-      {
-        "version": "0.2.3",
-        "date": "2026-12-14T12:46:40Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-        "size": 1597951
       }
     ]
   },

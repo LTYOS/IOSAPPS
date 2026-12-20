@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:12Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:10Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "size": 55789135
+        },
+        {
+          "version": "1.0.35",
+          "date": "2026-12-16T09:15:43Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
+          "size": 55745077
+        }
+      ]
+    },
+    {
+      "repo": "huami1314/Facet",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336
+        },
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341
+        },
+        {
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319
+        }
+      ]
+    },
+    {
       "repo": "Mikasa-san/Samae",
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
@@ -450,36 +510,6 @@
       ]
     },
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-15T12:42:01Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "size": 55438470
-        }
-      ]
-    },
-    {
       "repo": "LinkPass888/Kazumi-Swift",
       "name": "Kazumi",
       "bundleIdentifier": "com.linkpass.kazumi",
@@ -506,36 +536,6 @@
           "date": "2026-12-08T09:08:42Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
           "size": 21430046
-        }
-      ]
-    },
-    {
-      "repo": "huami1314/Facet",
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341
-        },
-        {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319
-        },
-        {
-          "version": "0.2.3",
-          "date": "2026-12-14T12:46:40Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "size": 1597951
         }
       ]
     },
