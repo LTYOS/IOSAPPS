@@ -456,6 +456,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.7",
+        "date": "2026-12-21T03:26:03Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.7/APP_3.2.7.ipa",
+        "size": 70386762
+      },
+      {
         "version": "3.2.6",
         "date": "2026-12-20T14:50:23Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
@@ -466,12 +472,6 @@
         "date": "2026-12-19T23:44:18Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
         "size": 70327636
-      },
-      {
-        "version": "3.2.4",
-        "date": "2026-12-19T03:56:37Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
-        "size": 70320106
       }
     ]
   },
