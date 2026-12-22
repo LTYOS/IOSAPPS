@@ -6,6 +6,156 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "twobirdsfly/Hentai-Park",
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.18.1",
+          "date": "2026-12-22T18:20:19Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+          "size": 20988932
+        },
+        {
+          "version": "0.18.0",
+          "date": "2026-12-22T06:35:38Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+          "size": 20669375
+        },
+        {
+          "version": "0.17.6",
+          "date": "2026-12-21T17:54:23Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+          "size": 20532342
+        }
+      ]
+    },
+    {
+      "repo": "SheldonJoO/TreeNB",
+      "name": "树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
+      "localizedDescription": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.openssai.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.9",
+          "date": "2026-12-22T17:34:13Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.9/TreeNB-202612211205-unsigned.ipa",
+          "size": 20110110
+        },
+        {
+          "version": "1.4.8",
+          "date": "2026-11-29T13:42:25Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
+          "size": 21030483
+        },
+        {
+          "version": "1.4.7",
+          "date": "2026-11-29T10:41:00Z",
+          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.7/TreeNB-202611291747-unsigned.ipa",
+          "size": 21026725
+        }
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T17:28:23Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-20T14:20:57Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977
+        },
+        {
+          "version": "2.1.2",
+          "date": "2026-12-19T00:58:31Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+          "size": 170557456
+        }
+      ]
+    },
+    {
+      "repo": "Pilipala9919/MarcoMovie",
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.19",
+          "date": "2026-12-22T16:22:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
+          "size": 66087456
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-22T16:22:17Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
+          "size": 4966252
+        },
+        {
+          "version": "0.8.17",
+          "date": "2026-12-18T16:05:21Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
+          "size": 65580008
+        }
+      ]
+    },
+    {
+      "repo": "Mikasa-san/Samae",
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961
+        },
+        {
+          "version": "2.7",
+          "date": "2026-12-22T03:37:58Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+          "size": 8624989
+        },
+        {
+          "version": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274
+        }
+      ]
+    },
+    {
       "repo": "81199000/DouDuo",
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
@@ -66,66 +216,6 @@
       ]
     },
     {
-      "repo": "twobirdsfly/Hentai-Park",
-      "name": "HentaiPark",
-      "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.18.0",
-          "date": "2026-12-22T06:35:38Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
-          "size": 20669375
-        },
-        {
-          "version": "0.17.6",
-          "date": "2026-12-21T17:54:23Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.6/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
-          "size": 20532342
-        },
-        {
-          "version": "0.17.5",
-          "date": "2026-12-20T03:45:34Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.5/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
-          "size": 20459956
-        }
-      ]
-    },
-    {
-      "repo": "Mikasa-san/Samae",
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.7",
-          "date": "2026-12-22T03:37:58Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "size": 8624989
-        },
-        {
-          "version": "2.6.2",
-          "date": "2026-12-20T16:20:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-          "size": 8206274
-        },
-        {
-          "version": "2.6",
-          "date": "2026-12-20T11:53:36Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
-          "size": 8113947
-        }
-      ]
-    },
-    {
       "repo": "Alex0510/ipadn",
       "name": "iPadn",
       "bundleIdentifier": "com.local.ipadn",
@@ -139,7 +229,7 @@
           "version": "2.5.4",
           "date": "2026-12-21T16:33:21Z",
           "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "size": 66552071
+          "size": 66556358
         },
         {
           "version": "2.5.3",
@@ -336,36 +426,6 @@
       ]
     },
     {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-20T14:20:57Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "size": 171337977
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-19T00:58:31Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
-          "size": 170557456
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-18T16:02:48Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
-          "size": 170492291
-        }
-      ]
-    },
-    {
       "repo": "oilycn/Gnoix",
       "name": "Gnoix",
       "bundleIdentifier": "cn.oily.gnoix",
@@ -482,30 +542,6 @@
           "date": "2026-02-27T04:18:41Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
           "size": 34811049
-        }
-      ]
-    },
-    {
-      "repo": "Pilipala9919/MarcoMovie",
-      "name": "Marco Movie",
-      "bundleIdentifier": "com.pilipala.marcoMovie",
-      "developerName": "Pilipala9919",
-      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.8.17",
-          "date": "2026-12-18T16:05:21Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
-          "size": 65580008
-        },
-        {
-          "version": "0.8.16",
-          "date": "2026-12-18T09:15:16Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.16/MarcoMovie-0.8.16-ios-iphone-ipad-unsigned.ipa",
-          "size": 65462419
         }
       ]
     },
@@ -818,36 +854,6 @@
           "date": "2026-11-30T18:26:21Z",
           "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5%2B117-ios-unsigned.ipa",
           "size": 34755551
-        }
-      ]
-    },
-    {
-      "repo": "SheldonJoO/TreeNB",
-      "name": "树应用",
-      "bundleIdentifier": "com.openssai.app",
-      "developerName": "SheldonJoO",
-      "subtitle": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
-      "localizedDescription": "🌲树应用 | TreeNewBee Ⅱ，为完美侧载而生。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.openssai.app.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.4.8",
-          "date": "2026-11-29T13:42:25Z",
-          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.8/TreeNB-202611292115-unsigned.ipa",
-          "size": 21030483
-        },
-        {
-          "version": "1.4.7",
-          "date": "2026-11-29T10:41:00Z",
-          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.7/TreeNB-202611291747-unsigned.ipa",
-          "size": 21026725
-        },
-        {
-          "version": "1.4.6",
-          "date": "2026-11-28T06:29:28Z",
-          "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.6/TreeNB-202611281307-unsigned.ipa",
-          "size": 20940372
         }
       ]
     },

@@ -270,3 +270,7 @@ category = "utilities"
 [[app]]
 repo = "Mikasa-san/Samae"
 category = "utilities"
+
+[[app]]
+repo = "math-fournity/jailbreaks"
+category = "utilities"
