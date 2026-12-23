@@ -148,10 +148,6 @@ repo = "81199000/DouDuo"
 category = "utilities"
 
 [[app]]
-repo = "ccch1mneyyy/dsh-Go"
-category = "utilities"
-
-[[app]]
 repo = "oilycn/LCSwitcher"
 category = "utilities"
 

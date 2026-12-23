@@ -6,6 +6,126 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "oilycn/Gnoix",
+      "name": "Gnoix",
+      "bundleIdentifier": "cn.oily.gnoix",
+      "developerName": "oilycn",
+      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.39",
+          "date": "2026-12-23T12:18:53Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.39/Gnoix_v1.3.39.ipa",
+          "size": 18850287
+        },
+        {
+          "version": "1.3.38",
+          "date": "2026-12-23T08:08:45Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.38/Gnoix_v1.3.38.ipa",
+          "size": 18847199
+        },
+        {
+          "version": "1.3.37",
+          "date": "2026-12-20T03:11:00Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.37/Gnoix_v1.3.37.ipa",
+          "size": 19788306
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23T06:35:37Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536
+        },
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:12Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:10Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
+          "size": 55789135
+        }
+      ]
+    },
+    {
+      "repo": "Pilipala9919/MarcoMovie",
+      "name": "Marco Movie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "developerName": "Pilipala9919",
+      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.20",
+          "date": "2026-12-23T05:21:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.20/MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa",
+          "size": 66187006
+        },
+        {
+          "version": "0.8.19",
+          "date": "2026-12-22T16:22:14Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
+          "size": 66087456
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-22T16:22:17Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
+          "size": 4966252
+        }
+      ]
+    },
+    {
+      "repo": "Kianuni/Erosion-CN",
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jbdotparty.Erosion.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594
+        },
+        {
+          "version": "1.0.10",
+          "date": "2026-12-15T08:44:23Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
+          "size": 7106333
+        }
+      ]
+    },
+    {
       "repo": "zxsos/HGhubX",
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
@@ -92,66 +212,6 @@
           "date": "2026-11-29T10:41:00Z",
           "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.7/TreeNB-202611291747-unsigned.ipa",
           "size": 21026725
-        }
-      ]
-    },
-    {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-22T17:28:23Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-          "size": 171934776
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-20T14:20:57Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "size": 171337977
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-19T00:58:31Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
-          "size": 170557456
-        }
-      ]
-    },
-    {
-      "repo": "Pilipala9919/MarcoMovie",
-      "name": "Marco Movie",
-      "bundleIdentifier": "com.pilipala.marcoMovie",
-      "developerName": "Pilipala9919",
-      "subtitle": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "localizedDescription": "由 Pilipala 开发的多端自适应播放器（支持 Android 电视/手机/平板、Apple TV、HarmonyOS NEXT、iOS/iPadOS、Windows、macOS）。仅提供工具，不含影视资源；内容和配置由用户自行合法获取。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.pilipala.marcoMovie.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.8.19",
-          "date": "2026-12-22T16:22:14Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
-          "size": 66087456
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-22T16:22:17Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
-          "size": 4966252
-        },
-        {
-          "version": "0.8.17",
-          "date": "2026-12-18T16:05:21Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.17/MarcoMovie-0.8.17-ios-iphone-ipad-unsigned.ipa",
-          "size": 65580008
         }
       ]
     },
@@ -366,36 +426,6 @@
       ]
     },
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.37",
-          "date": "2026-12-20T19:11:12Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077
-        }
-      ]
-    },
-    {
       "repo": "huami1314/Facet",
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
@@ -422,36 +452,6 @@
           "date": "2026-12-16T08:26:25Z",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
           "size": 1620319
-        }
-      ]
-    },
-    {
-      "repo": "oilycn/Gnoix",
-      "name": "Gnoix",
-      "bundleIdentifier": "cn.oily.gnoix",
-      "developerName": "oilycn",
-      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.37",
-          "date": "2026-12-20T03:11:00Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.37/Gnoix_v1.3.37.ipa",
-          "size": 19788306
-        },
-        {
-          "version": "1.3.36",
-          "date": "2026-12-16T15:29:04Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.36/Gnoix_v1.3.36.ipa",
-          "size": 17990646
-        },
-        {
-          "version": "1.3.35",
-          "date": "2026-12-15T03:31:46Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.35/Gnoix_v1.3.35.ipa",
-          "size": 28447599
         }
       ]
     },
@@ -662,36 +662,6 @@
           "date": "2026-11-08T22:05:57Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
           "size": 16924687
-        }
-      ]
-    },
-    {
-      "repo": "Kianuni/Erosion-CN",
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
-      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jbdotparty.Erosion.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "size": 7104594
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-12-12T13:21:44Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
-          "size": 7088180
         }
       ]
     },
