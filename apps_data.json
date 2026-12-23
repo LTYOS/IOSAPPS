@@ -624,6 +624,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.13",
+        "date": "2026-12-23T14:54:03Z",
+        "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+        "size": 7195573
+      },
+      {
         "version": "1.0.12",
         "date": "2026-12-23T05:14:41Z",
         "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
@@ -634,12 +640,6 @@
         "date": "2026-12-16T03:08:01Z",
         "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
         "size": 7104594
-      },
-      {
-        "version": "1.0.10",
-        "date": "2026-12-15T08:44:23Z",
-        "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-        "size": 7106333
       }
     ]
   },
@@ -930,12 +930,6 @@
         "date": "2026-12-22T16:22:14Z",
         "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
         "size": 66087456
-      },
-      {
-        "version": "0.2.2",
-        "date": "2026-12-22T16:22:17Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
-        "size": 4966252
       }
     ]
   },
@@ -970,6 +964,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.5.6",
+        "date": "2026-12-23T16:31:51Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+        "size": 69518168
+      },
+      {
         "version": "2.5.4",
         "date": "2026-12-21T16:33:21Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
@@ -980,12 +980,6 @@
         "date": "2026-12-21T12:10:58Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
         "size": 55253931
-      },
-      {
-        "version": "2.5.2",
-        "date": "2026-12-19T15:02:59Z",
-        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
-        "size": 59420689
       }
     ]
   },
@@ -1014,6 +1008,34 @@
         "date": "2026-12-20T16:20:07Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
         "size": 8206274
+      }
+    ]
+  },
+  {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "bundle_id": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+    "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "2.3.0",
+        "date": "2026-12-22T17:28:23Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+        "size": 171934776
+      },
+      {
+        "version": "2.2.0",
+        "date": "2026-12-20T14:20:57Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+        "size": 171337977
+      },
+      {
+        "version": "2.1.2",
+        "date": "2026-12-19T00:58:31Z",
+        "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+        "size": 170557456
       }
     ]
   }

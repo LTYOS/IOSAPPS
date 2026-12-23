@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "Alex0510/ipadn",
+      "name": "iPadn",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
+      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.5.6",
+          "date": "2026-12-23T16:31:51Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+          "size": 69518168
+        },
+        {
+          "version": "2.5.4",
+          "date": "2026-12-21T16:33:21Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
+          "size": 66556358
+        },
+        {
+          "version": "2.5.3",
+          "date": "2026-12-21T12:10:58Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
+          "size": 55253931
+        }
+      ]
+    },
+    {
+      "repo": "Kianuni/Erosion-CN",
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jbdotparty.Erosion.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-23T14:54:03Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.13/Erosion_v1.0.13_Bilingual.ipa",
+          "size": 7195573
+        },
+        {
+          "version": "1.0.12",
+          "date": "2026-12-23T05:14:41Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
+          "size": 7186804
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594
+        }
+      ]
+    },
+    {
       "repo": "oilycn/Gnoix",
       "name": "Gnoix",
       "bundleIdentifier": "cn.oily.gnoix",
@@ -86,42 +146,6 @@
           "date": "2026-12-22T16:22:14Z",
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.19/MarcoMovie-0.8.19-ios-iphone-ipad-unsigned.ipa",
           "size": 66087456
-        },
-        {
-          "version": "0.2.2",
-          "date": "2026-12-22T16:22:17Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
-          "size": 4966252
-        }
-      ]
-    },
-    {
-      "repo": "Kianuni/Erosion-CN",
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "Kianuni",
-      "subtitle": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
-      "localizedDescription": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.jbdotparty.Erosion.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.12",
-          "date": "2026-12-23T05:14:41Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.12/Erosion_v1.0.12_Bilingual.ipa",
-          "size": 7186804
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-16T03:08:01Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
-          "size": 7104594
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333
         }
       ]
     },
@@ -216,6 +240,36 @@
       ]
     },
     {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T17:28:23Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-20T14:20:57Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977
+        },
+        {
+          "version": "2.1.2",
+          "date": "2026-12-19T00:58:31Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+          "size": 170557456
+        }
+      ]
+    },
+    {
       "repo": "Mikasa-san/Samae",
       "name": "Samae",
       "bundleIdentifier": "com.hitori.samae",
@@ -302,36 +356,6 @@
           "date": "2026-12-21T17:31:01Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
           "size": 70067686
-        }
-      ]
-    },
-    {
-      "repo": "Alex0510/ipadn",
-      "name": "iPadn",
-      "bundleIdentifier": "com.local.ipadn",
-      "developerName": "Alex0510",
-      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.5.4",
-          "date": "2026-12-21T16:33:21Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "size": 66556358
-        },
-        {
-          "version": "2.5.3",
-          "date": "2026-12-21T12:10:58Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.3/iPadn-2.5.3.ipa",
-          "size": 55253931
-        },
-        {
-          "version": "2.5.2",
-          "date": "2026-12-19T15:02:59Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
-          "size": 59420689
         }
       ]
     },

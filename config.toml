@@ -270,3 +270,7 @@ category = "utilities"
 [[app]]
 repo = "math-fournity/jailbreaks"
 category = "utilities"
+
+[[app]]
+repo = "ccch1mneyyy/dsh-Go"
+category = "utilities"
