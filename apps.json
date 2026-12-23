@@ -6,6 +6,36 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "zxsos/HGhubX",
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212
+        },
+        {
+          "version": "3.9.2",
+          "date": "2026-12-21T13:01:23Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+          "size": 8202814
+        },
+        {
+          "version": "3.9.0",
+          "date": "2026-12-21T11:22:04Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.0/HGhubX_3.9.0_ios.ipa",
+          "size": 8199404
+        }
+      ]
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
@@ -302,36 +332,6 @@
           "date": "2026-12-12T07:24:26Z",
           "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
           "size": 21486513
-        }
-      ]
-    },
-    {
-      "repo": "zxsos/HGhubX",
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.9.2",
-          "date": "2026-12-21T13:01:23Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-          "size": 8202814
-        },
-        {
-          "version": "3.9.0",
-          "date": "2026-12-21T11:22:04Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.0/HGhubX_3.9.0_ios.ipa",
-          "size": 8199404
-        },
-        {
-          "version": "3.8.2",
-          "date": "2026-12-11T17:11:25Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957
         }
       ]
     },
