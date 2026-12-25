@@ -920,6 +920,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.9.2",
+        "date": "2026-12-25T03:24:45Z",
+        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.2/MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa",
+        "size": 67591933
+      },
+      {
         "version": "0.8.20",
         "date": "2026-12-23T05:21:14Z",
         "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.8.20/MarcoMovie-0.8.20-ios-iphone-ipad-unsigned.ipa",
