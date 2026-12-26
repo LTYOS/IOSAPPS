@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "twobirdsfly/Hentai-Park",
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.18.4",
+          "date": "2026-12-26T21:14:34Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
+          "size": 21482863
+        },
+        {
+          "version": "0.18.3",
+          "date": "2026-12-26T19:10:25Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
+          "size": 21463912
+        },
+        {
+          "version": "0.18.2",
+          "date": "2026-12-24T18:46:48Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
+          "size": 21253773
+        }
+      ]
+    },
+    {
+      "repo": "zxsos/HGhubX",
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643
+        },
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23T01:06:10Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212
+        },
+        {
+          "version": "3.9.2",
+          "date": "2026-12-21T13:01:23Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+          "size": 8202814
+        }
+      ]
+    },
+    {
       "repo": "AniBakaBaka/AniBaka",
       "name": "Baka",
       "bundleIdentifier": "ani.baka",
@@ -176,6 +236,12 @@
           "date": "2026-12-25T03:24:45Z",
           "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.2/MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa",
           "size": 67591933
+        },
+        {
+          "version": "0.9.0",
+          "date": "2026-12-26T15:20:57Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.0/MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa",
+          "size": 67465720
         }
       ]
     },
@@ -266,36 +332,6 @@
           "date": "2026-12-17T13:14:39Z",
           "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.14/FlClash-0.9.14-ios-arm64-unsigned.ipa",
           "size": 89476156
-        }
-      ]
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "name": "HentaiPark",
-      "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.18.2",
-          "date": "2026-12-24T18:46:48Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
-          "size": 21253773
-        },
-        {
-          "version": "0.18.1",
-          "date": "2026-12-22T18:20:19Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
-          "size": 20988932
-        },
-        {
-          "version": "0.18.0",
-          "date": "2026-12-22T06:35:38Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
-          "size": 20669375
         }
       ]
     },
@@ -416,36 +452,6 @@
           "date": "2026-12-16T11:47:10Z",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
           "size": 55789135
-        }
-      ]
-    },
-    {
-      "repo": "zxsos/HGhubX",
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "subtitle": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "localizedDescription": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hghubx.app.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.9.3",
-          "date": "2026-12-23T01:06:10Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
-          "size": 8208212
-        },
-        {
-          "version": "3.9.2",
-          "date": "2026-12-21T13:01:23Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
-          "size": 8202814
-        },
-        {
-          "version": "3.9.0",
-          "date": "2026-12-21T11:22:04Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.0/HGhubX_3.9.0_ios.ipa",
-          "size": 8199404
         }
       ]
     },
@@ -864,8 +870,8 @@
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261226.ddadf1c-ios-unsigned.ipa",
-          "size": 55902146
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261227.96041b0-ios-unsigned.ipa",
+          "size": 55905647
         },
         {
           "version": "2.0.6",
