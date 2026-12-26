@@ -848,6 +848,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.3.41",
+        "date": "2026-12-26T00:58:43Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
+        "size": 19166797
+      },
+      {
         "version": "1.3.40",
         "date": "2026-12-24T04:27:40Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
@@ -858,12 +864,6 @@
         "date": "2026-12-23T12:18:53Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.39/Gnoix_v1.3.39.ipa",
         "size": 18850287
-      },
-      {
-        "version": "1.3.38",
-        "date": "2026-12-23T08:08:45Z",
-        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.38/Gnoix_v1.3.38.ipa",
-        "size": 18847199
       }
     ]
   },
