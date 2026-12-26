@@ -316,6 +316,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.2",
+        "date": "2026-12-26T10:47:22Z",
+        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+        "size": 21073700
+      },
+      {
         "version": "3.2.1",
         "date": "2026-12-21T16:04:47Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
@@ -326,12 +332,6 @@
         "date": "2026-12-16T09:38:22Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
         "size": 20629713
-      },
-      {
-        "version": "3.1.10",
-        "date": "2026-12-12T07:24:26Z",
-        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-        "size": 21486513
       }
     ]
   },
@@ -456,22 +456,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.3.4",
+        "date": "2026-12-26T09:57:05Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
+        "size": 70370411
+      },
+      {
+        "version": "3.3.3",
+        "date": "2026-12-26T07:32:44Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
+        "size": 70289665
+      },
+      {
         "version": "3.3.2",
         "date": "2026-12-25T17:39:02Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
         "size": 70257601
-      },
-      {
-        "version": "3.3.1",
-        "date": "2026-12-24T08:52:22Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-        "size": 70117452
-      },
-      {
-        "version": "3.3.0",
-        "date": "2026-12-22T09:21:21Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-        "size": 70074513
       }
     ]
   },
@@ -540,6 +540,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "5.3.1",
+        "date": "2026-12-26T12:26:21Z",
+        "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+        "size": 22595812
+      },
+      {
         "version": "5.3.0",
         "date": "2026-12-12T12:32:00Z",
         "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.0%2B261211/baka-5.3.0%2B261211-ios-unsigned.ipa",
@@ -550,12 +556,6 @@
         "date": "2026-11-18T12:04:44Z",
         "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
         "size": 23563780
-      },
-      {
-        "version": "5.2.4",
-        "date": "2026-11-05T04:35:12Z",
-        "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.4%2B1101/baka-5.2.4%2B1101-ios-unsigned.ipa",
-        "size": 23708307
       }
     ]
   },
@@ -596,6 +596,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.2.2",
+        "date": "2026-12-26T10:43:06Z",
+        "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+        "size": 25152372
+      },
+      {
         "version": "2.2.1",
         "date": "2026-11-14T08:11:53Z",
         "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
@@ -606,12 +612,6 @@
         "date": "2026-11-03T07:43:02Z",
         "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
         "size": 24933082
-      },
-      {
-        "version": "2.2.0",
-        "date": "2026-11-02T12:28:28Z",
-        "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.1/PiliPlus_ios_2.2.0%2B5590.ipa",
-        "size": 24914746
       }
     ]
   },
