@@ -233,9 +233,9 @@
     "versions": [
       {
         "version": "nightly",
-        "date": "2026-12-18T16:08:57Z",
+        "date": "2026-12-27T12:37:09Z",
         "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-        "size": 22029601
+        "size": 22044530
       },
       {
         "version": "3.8.0",
@@ -704,9 +704,15 @@
     "bundle_id": "me.rrmm.hongguo",
     "name": "果多",
     "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
-    "subtitle": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速  ## 壁纸广场 - 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」 - 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛 - 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享 - 电视壁纸支持连接多台电视，选哪台传哪台  ## 播放和设置 - 设置里新增默认清晰度、默认倍速、铺满全屏 - 「更多」里的清晰度、倍速、弹",
+    "subtitle": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
     "category": "utilities",
     "versions": [
+      {
+        "version": "2.3",
+        "date": "2026-12-27T08:36:23Z",
+        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
+        "size": 16661124
+      },
       {
         "version": "2.2",
         "date": "2026-12-25T12:05:24Z",
@@ -718,12 +724,6 @@
         "date": "2026-12-24T15:38:25Z",
         "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
         "size": 16441690
-      },
-      {
-        "version": "2.0",
-        "date": "2026-12-21T16:10:10Z",
-        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-        "size": 15618057
       }
     ]
   },
@@ -732,7 +732,7 @@
     "bundle_id": "me.rrmm.douduo",
     "name": "抖多",
     "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
-    "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+    "subtitle": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
     "category": "utilities",
     "versions": [
       {
@@ -765,21 +765,21 @@
     "versions": [
       {
         "version": "0.5.7",
+        "date": "2026-12-27T08:25:44Z",
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.7/Poki-external-0.5.7-3214.ipa",
+        "size": 156170360
+      },
+      {
+        "version": "0.5.8",
         "date": "2026-11-08T13:40:16Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.7-3210.ipa",
-        "size": 156131657
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.8-3216.ipa",
+        "size": 156170351
       },
       {
         "version": "0.5.7",
-        "date": "2026-11-09T11:54:14Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.7-3210.ipa",
-        "size": 156131657
-      },
-      {
-        "version": "0.5.6",
         "date": "2026-11-08T13:40:36Z",
-        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.6-3093.ipa",
-        "size": 156347264
+        "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.7-3214.ipa",
+        "size": 156170360
       }
     ]
   },
@@ -792,6 +792,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.18.5",
+        "date": "2026-12-27T10:14:04Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+        "size": 21642850
+      },
+      {
         "version": "0.18.4",
         "date": "2026-12-26T21:14:34Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
@@ -802,12 +808,6 @@
         "date": "2026-12-26T19:10:25Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
         "size": 21463912
-      },
-      {
-        "version": "0.18.2",
-        "date": "2026-12-24T18:46:48Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
-        "size": 21253773
       }
     ]
   },
@@ -932,10 +932,10 @@
         "size": 67591933
       },
       {
-        "version": "0.9.0",
-        "date": "2026-12-26T15:20:57Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.0/MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa",
-        "size": 67465720
+        "version": "0.9.1",
+        "date": "2026-12-27T08:22:47Z",
+        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.1/MarcoMovie-0.9.1-ios-iphone-ipad-unsigned.ipa",
+        "size": 67491618
       }
     ]
   },
@@ -970,6 +970,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.6.2",
+        "date": "2026-12-27T10:10:16Z",
+        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa",
+        "size": 69814791
+      },
+      {
         "version": "2.6.0",
         "date": "2026-12-24T14:35:38Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
@@ -980,12 +986,6 @@
         "date": "2026-12-23T16:31:51Z",
         "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
         "size": 69518168
-      },
-      {
-        "version": "2.5.4",
-        "date": "2026-12-21T16:33:21Z",
-        "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-        "size": 66556358
       }
     ]
   },
@@ -998,6 +998,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.0.1",
+        "date": "2026-12-27T12:05:00Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+        "size": 17784926
+      },
+      {
         "version": "2.7.1",
         "date": "2026-12-22T15:27:07Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
@@ -1008,12 +1014,6 @@
         "date": "2026-12-22T03:37:58Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
         "size": 8624989
-      },
-      {
-        "version": "2.6.2",
-        "date": "2026-12-20T16:20:07Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-        "size": 8206274
       }
     ]
   },
@@ -1042,6 +1042,34 @@
         "date": "2026-12-19T00:58:31Z",
         "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
         "size": 170557456
+      }
+    ]
+  },
+  {
+    "repo": "soci-art/3uFPSync-iOS",
+    "bundle_id": "com.sociart.fpsync",
+    "name": "3uFPSync-iOS",
+    "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
+    "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+    "category": "utilities",
+    "versions": [
+      {
+        "version": "1.0.6",
+        "date": "2026-12-21T16:04:17Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+        "size": 6033058
+      },
+      {
+        "version": "1.0.4",
+        "date": "2026-12-20T10:29:43Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+        "size": 5957882
+      },
+      {
+        "version": "1.0.3",
+        "date": "2026-12-20T08:33:12Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
+        "size": 5770887
       }
     ]
   }

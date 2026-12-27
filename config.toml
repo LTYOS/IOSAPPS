@@ -274,3 +274,7 @@ category = "utilities"
 [[app]]
 repo = "ccch1mneyyy/dsh-Go"
 category = "utilities"
+
+[[app]]
+repo = "soci-art/3uFPSync-iOS"
+category = "utilities"

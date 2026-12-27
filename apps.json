@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "LiveContainer/LiveContainer",
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.kdt.livecontainer.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-27T12:37:09Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22044530
+        },
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
+          "size": 35403538
+        },
+        {
+          "version": "3.7.2",
+          "date": "2026-02-27T04:18:41Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
+          "size": 34811049
+        }
+      ]
+    },
+    {
+      "repo": "Mikasa-san/Samae",
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-27T12:05:00Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+          "size": 17784926
+        },
+        {
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961
+        },
+        {
+          "version": "2.7",
+          "date": "2026-12-22T03:37:58Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+          "size": 8624989
+        }
+      ]
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
@@ -15,6 +75,12 @@
       "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.18.5",
+          "date": "2026-12-27T10:14:04Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+          "size": 21642850
+        },
         {
           "version": "0.18.4",
           "date": "2026-12-26T21:14:34Z",
@@ -26,12 +92,96 @@
           "date": "2026-12-26T19:10:25Z",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
           "size": 21463912
+        }
+      ]
+    },
+    {
+      "repo": "Alex0510/ipadn",
+      "name": "iPadn",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
+      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6.2",
+          "date": "2026-12-27T10:10:16Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.2/iPadn-2.6.2.ipa",
+          "size": 69814791
         },
         {
-          "version": "0.18.2",
-          "date": "2026-12-24T18:46:48Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
-          "size": 21253773
+          "version": "2.6.0",
+          "date": "2026-12-24T14:35:38Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
+          "size": 69736731
+        },
+        {
+          "version": "2.5.6",
+          "date": "2026-12-23T16:31:51Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
+          "size": 69518168
+        }
+      ]
+    },
+    {
+      "repo": "81199000/GuoDuo",
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "localizedDescription": "果多：红果短剧第三方客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
+          "size": 16661124
+        },
+        {
+          "version": "2.2",
+          "date": "2026-12-25T12:05:24Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "size": 16519079
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-24T15:38:25Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "size": 16441690
+        }
+      ]
+    },
+    {
+      "repo": "JosssphZhou/poki",
+      "name": "Poki",
+      "bundleIdentifier": "nz.zheha.poki",
+      "developerName": "JosssphZhou",
+      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.7",
+          "date": "2026-12-27T08:25:44Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.7/Poki-external-0.5.7-3214.ipa",
+          "size": 156170360
+        },
+        {
+          "version": "0.5.8",
+          "date": "2026-11-08T13:40:16Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.8-3216.ipa",
+          "size": 156170351
+        },
+        {
+          "version": "0.5.7",
+          "date": "2026-11-08T13:40:36Z",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.7-3214.ipa",
+          "size": 156170360
         }
       ]
     },
@@ -238,10 +388,10 @@
           "size": 67591933
         },
         {
-          "version": "0.9.0",
-          "date": "2026-12-26T15:20:57Z",
-          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.0/MarcoMovie-0.9.0-ios-iphone-ipad-unsigned.ipa",
-          "size": 67465720
+          "version": "0.9.1",
+          "date": "2026-12-27T08:22:47Z",
+          "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.1/MarcoMovie-0.9.1-ios-iphone-ipad-unsigned.ipa",
+          "size": 67491618
         }
       ]
     },
@@ -250,8 +400,8 @@
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "subtitle": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
-      "localizedDescription": "DouDuo：适配 iPhone Duo / iPad 的第三方抖音客户端——原生播放、秒开 + 50 条预缓存、横滑快进、弹幕、评论、直播聊天、搜索、喜欢/收藏/历史",
+      "subtitle": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
+      "localizedDescription": "抖多：第三方抖音客户端，原生 SwiftUI，适配 iPhone、iPhone Duo 折叠屏和 iPad",
       "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.douduo.png",
       "category": "utilities",
       "versions": [
@@ -272,36 +422,6 @@
           "date": "2026-12-22T10:39:03Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
           "size": 24562638
-        }
-      ]
-    },
-    {
-      "repo": "81199000/GuoDuo",
-      "name": "果多",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速  ## 壁纸广场 - 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」 - 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛 - 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享 - 电视壁纸支持连接多台电视，选哪台传哪台  ## 播放和设置 - 设置里新增默认清晰度、默认倍速、铺满全屏 - 「更多」里的清晰度、倍速、弹",
-      "localizedDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速  ## 壁纸广场 - 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」 - 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛 - 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享 - 电视壁纸支持连接多台电视，选哪台传哪台  ## 播放和设置 - 设置里新增默认清晰度、默认倍速、铺满全屏 - 「更多」里的清晰度、倍速、弹",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/me.rrmm.hongguo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
-          "size": 16519079
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-24T15:38:25Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-          "size": 16441690
-        },
-        {
-          "version": "2.0",
-          "date": "2026-12-21T16:10:10Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa",
-          "size": 15618057
         }
       ]
     },
@@ -332,36 +452,6 @@
           "date": "2026-12-17T13:14:39Z",
           "downloadURL": "https://github.com/chenx-dust/FlClash-Patched/releases/download/v0.9.14/FlClash-0.9.14-ios-arm64-unsigned.ipa",
           "size": 89476156
-        }
-      ]
-    },
-    {
-      "repo": "Alex0510/ipadn",
-      "name": "iPadn",
-      "bundleIdentifier": "com.local.ipadn",
-      "developerName": "Alex0510",
-      "subtitle": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "localizedDescription": "Search, download and install the apps you own on iPhone and iPad: older versions, removed apps, regional prices and native install. 11 languages. | 在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价与原",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.ipadn.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-24T14:35:38Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.6.0/iPadn-2.6.0.ipa",
-          "size": 69736731
-        },
-        {
-          "version": "2.5.6",
-          "date": "2026-12-23T16:31:51Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.6/iPadn-2.5.6.ipa",
-          "size": 69518168
-        },
-        {
-          "version": "2.5.4",
-          "date": "2026-12-21T16:33:21Z",
-          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
-          "size": 66556358
         }
       ]
     },
@@ -516,32 +606,32 @@
       ]
     },
     {
-      "repo": "Mikasa-san/Samae",
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
+      "repo": "soci-art/3uFPSync-iOS",
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961
+          "version": "1.0.6",
+          "date": "2026-12-21T16:04:17Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058
         },
         {
-          "version": "2.7",
-          "date": "2026-12-22T03:37:58Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "size": 8624989
+          "version": "1.0.4",
+          "date": "2026-12-20T10:29:43Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+          "size": 5957882
         },
         {
-          "version": "2.6.2",
-          "date": "2026-12-20T16:20:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-          "size": 8206274
+          "version": "1.0.3",
+          "date": "2026-12-20T08:33:12Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
+          "size": 5770887
         }
       ]
     },
@@ -632,36 +722,6 @@
           "date": "2026-12-15T04:23:25Z",
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
           "size": 25307024
-        }
-      ]
-    },
-    {
-      "repo": "LiveContainer/LiveContainer",
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "subtitle": "Run iOS apps without actually installing them!",
-      "localizedDescription": "Run iOS apps without actually installing them!",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.kdt.livecontainer.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "nightly",
-          "date": "2026-12-18T16:08:57Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22029601
-        },
-        {
-          "version": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
-          "size": 35403538
-        },
-        {
-          "version": "3.7.2",
-          "date": "2026-02-27T04:18:41Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
-          "size": 34811049
         }
       ]
     },
@@ -1004,36 +1064,6 @@
           "date": "2026-10-23T20:45:34Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
           "size": 14531954
-        }
-      ]
-    },
-    {
-      "repo": "JosssphZhou/poki",
-      "name": "Poki",
-      "bundleIdentifier": "nz.zheha.poki",
-      "developerName": "JosssphZhou",
-      "subtitle": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "localizedDescription": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/nz.zheha.poki.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.5.7",
-          "date": "2026-11-08T13:40:16Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-prealpha-latest/Poki-external-0.5.7-3210.ipa",
-          "size": 156131657
-        },
-        {
-          "version": "0.5.7",
-          "date": "2026-11-09T11:54:14Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-prealpha-latest/Poki-external-0.5.7-3210.ipa",
-          "size": 156131657
-        },
-        {
-          "version": "0.5.6",
-          "date": "2026-11-08T13:40:36Z",
-          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/ios-alpha-latest/Poki-external-0.5.6-3093.ipa",
-          "size": 156347264
         }
       ]
     },
