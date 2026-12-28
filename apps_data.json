@@ -456,6 +456,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.4.5",
+        "date": "2026-12-28T04:15:36Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+        "size": 69128217
+      },
+      {
         "version": "3.3.4",
         "date": "2026-12-26T09:57:05Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
@@ -466,12 +472,6 @@
         "date": "2026-12-26T07:32:44Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
         "size": 70289665
-      },
-      {
-        "version": "3.3.2",
-        "date": "2026-12-25T17:39:02Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
-        "size": 70257601
       }
     ]
   },
@@ -569,6 +569,12 @@
     "versions": [
       {
         "version": "1.8.13",
+        "date": "2026-12-28T03:05:13Z",
+        "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build15/Yingxia-1.8.13-build15-iOS16.2-NoJava-unsigned.ipa",
+        "size": 116840708
+      },
+      {
+        "version": "1.8.13",
         "date": "2026-12-18T02:06:13Z",
         "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build14/Yingxia-1.8.13-build14-iOS16.2-NoJava-unsigned.ipa",
         "size": 114368712
@@ -578,12 +584,6 @@
         "date": "2026-12-09T02:02:07Z",
         "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
         "size": 113614132
-      },
-      {
-        "version": "1.8.13",
-        "date": "2026-12-03T02:02:04Z",
-        "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build12/Yingxia-1.8.13-build12-iOS16.2-NoJava-unsigned.ipa",
-        "size": 113447322
       }
     ]
   },
