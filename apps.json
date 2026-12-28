@@ -16,9 +16,15 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.4.5",
+          "version": "3.3.6",
+          "date": "2026-12-28T14:57:59Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+          "size": 69202119
+        },
+        {
+          "version": "3.3.5",
           "date": "2026-12-28T04:15:36Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
           "size": 69128217
         },
         {
@@ -26,12 +32,96 @@
           "date": "2026-12-26T09:57:05Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
           "size": 70370411
+        }
+      ]
+    },
+    {
+      "repo": "Predidit/Kazumi",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308
         },
         {
-          "version": "3.3.3",
-          "date": "2026-12-26T07:32:44Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-          "size": 70289665
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036
+        }
+      ]
+    },
+    {
+      "repo": "oilycn/Gnoix",
+      "name": "Gnoix",
+      "bundleIdentifier": "cn.oily.gnoix",
+      "developerName": "oilycn",
+      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.42",
+          "date": "2026-12-28T10:32:26Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+          "size": 18854694
+        },
+        {
+          "version": "1.3.41",
+          "date": "2026-12-26T00:58:43Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
+          "size": 19166797
+        },
+        {
+          "version": "1.3.40",
+          "date": "2026-12-24T04:27:40Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
+          "size": 18978288
+        }
+      ]
+    },
+    {
+      "repo": "soci-art/3uFPSync-iOS",
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-28T06:36:44Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+          "size": 10494332
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-21T16:04:17Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-20T10:29:43Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
+          "size": 5957882
         }
       ]
     },
@@ -426,36 +516,6 @@
       ]
     },
     {
-      "repo": "oilycn/Gnoix",
-      "name": "Gnoix",
-      "bundleIdentifier": "cn.oily.gnoix",
-      "developerName": "oilycn",
-      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.41",
-          "date": "2026-12-26T00:58:43Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-          "size": 19166797
-        },
-        {
-          "version": "1.3.40",
-          "date": "2026-12-24T04:27:40Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
-          "size": 18978288
-        },
-        {
-          "version": "1.3.39",
-          "date": "2026-12-23T12:18:53Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.39/Gnoix_v1.3.39.ipa",
-          "size": 18850287
-        }
-      ]
-    },
-    {
       "repo": "81199000/DouDuo",
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
@@ -662,66 +722,6 @@
           "date": "2026-12-19T00:58:31Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
           "size": 170557456
-        }
-      ]
-    },
-    {
-      "repo": "soci-art/3uFPSync-iOS",
-      "name": "3uFPSync-iOS",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "developerName": "soci-art",
-      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
-      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.6",
-          "date": "2026-12-21T16:04:17Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-12-20T10:29:43Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
-          "size": 5957882
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-12-20T08:33:12Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
-          "size": 5770887
-        }
-      ]
-    },
-    {
-      "repo": "Predidit/Kazumi",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.example.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.5.1",
-          "date": "2026-12-21T12:39:03Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-          "size": 31561544
-        },
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13T11:51:25Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036
-        },
-        {
-          "version": "2.4.9",
-          "date": "2026-12-07T13:44:44Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-          "size": 30514267
         }
       ]
     },

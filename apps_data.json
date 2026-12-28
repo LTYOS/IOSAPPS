@@ -204,6 +204,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.5.2",
+        "date": "2026-12-28T12:51:57Z",
+        "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+        "size": 31508308
+      },
+      {
         "version": "2.5.1",
         "date": "2026-12-21T12:39:03Z",
         "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
@@ -214,12 +220,6 @@
         "date": "2026-12-13T11:51:25Z",
         "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
         "size": 30666036
-      },
-      {
-        "version": "2.4.9",
-        "date": "2026-12-07T13:44:44Z",
-        "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-        "size": 30514267
       }
     ]
   },
@@ -456,9 +456,15 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "3.4.5",
+        "version": "3.3.6",
+        "date": "2026-12-28T14:57:59Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
+        "size": 69202119
+      },
+      {
+        "version": "3.3.5",
         "date": "2026-12-28T04:15:36Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
         "size": 69128217
       },
       {
@@ -466,12 +472,6 @@
         "date": "2026-12-26T09:57:05Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
         "size": 70370411
-      },
-      {
-        "version": "3.3.3",
-        "date": "2026-12-26T07:32:44Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.3/APP_3.3.3.ipa",
-        "size": 70289665
       }
     ]
   },
@@ -848,6 +848,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.3.42",
+        "date": "2026-12-28T10:32:26Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+        "size": 18854694
+      },
+      {
         "version": "1.3.41",
         "date": "2026-12-26T00:58:43Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
@@ -858,12 +864,6 @@
         "date": "2026-12-24T04:27:40Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
         "size": 18978288
-      },
-      {
-        "version": "1.3.39",
-        "date": "2026-12-23T12:18:53Z",
-        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.39/Gnoix_v1.3.39.ipa",
-        "size": 18850287
       }
     ]
   },
@@ -1054,6 +1054,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.0.8",
+        "date": "2026-12-28T06:36:44Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+        "size": 10494332
+      },
+      {
         "version": "1.0.6",
         "date": "2026-12-21T16:04:17Z",
         "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
@@ -1064,12 +1070,6 @@
         "date": "2026-12-20T10:29:43Z",
         "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
         "size": 5957882
-      },
-      {
-        "version": "1.0.3",
-        "date": "2026-12-20T08:33:12Z",
-        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.3/3uFPSync-iOS-1.0.3-unsigned.ipa",
-        "size": 5770887
       }
     ]
   }
