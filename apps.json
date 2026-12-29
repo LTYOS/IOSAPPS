@@ -16,22 +16,112 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.1.0",
+          "date": "2026-12-29T13:49:49Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+          "size": 9889751
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-29T09:43:28Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565
+        },
+        {
           "version": "1.0.9",
           "date": "2026-12-28T17:03:14Z",
           "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
           "size": 9883592
+        }
+      ]
+    },
+    {
+      "repo": "huami1314/Facet",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.4",
+          "date": "2026-12-29T13:35:18Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636
         },
         {
-          "version": "1.0.8",
-          "date": "2026-12-28T06:36:44Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
-          "size": 10494332
+          "version": "0.4.3",
+          "date": "2026-12-29T10:08:10Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909
         },
         {
-          "version": "1.0.6",
-          "date": "2026-12-21T16:04:17Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058
+          "version": "0.4.2",
+          "date": "2026-12-29T09:46:02Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098356
+        }
+      ]
+    },
+    {
+      "repo": "oilycn/Gnoix",
+      "name": "Gnoix",
+      "bundleIdentifier": "cn.oily.gnoix",
+      "developerName": "oilycn",
+      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.43",
+          "date": "2026-12-29T12:56:25Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.43/Gnoix_v1.3.43.ipa",
+          "size": 19164384
+        },
+        {
+          "version": "1.3.42",
+          "date": "2026-12-28T10:32:26Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+          "size": 18854694
+        },
+        {
+          "version": "1.3.41",
+          "date": "2026-12-26T00:58:43Z",
+          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
+          "size": 19166797
+        }
+      ]
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.19.1",
+          "date": "2026-12-29T12:39:21Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+          "size": 22183600
+        },
+        {
+          "version": "0.19.0",
+          "date": "2026-12-29T10:22:43Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
+          "size": 22183602
+        },
+        {
+          "version": "0.18.6",
+          "date": "2026-12-27T19:14:19Z",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+          "size": 21905095
         }
       ]
     },
@@ -46,6 +136,12 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:28Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
+          "size": 69202904
+        },
+        {
           "version": "3.3.6",
           "date": "2026-12-28T14:57:59Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
@@ -56,12 +152,96 @@
           "date": "2026-12-28T04:15:36Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
           "size": 69128217
+        }
+      ]
+    },
+    {
+      "repo": "Mikasa-san/Samae",
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1",
+          "date": "2026-12-29T06:55:45Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+          "size": 19092895
         },
         {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:57:05Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.4/APP_3.3.4.ipa",
-          "size": 70370411
+          "version": "3.0.2",
+          "date": "2026-12-27T13:17:34Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+          "size": 17634007
+        },
+        {
+          "version": "3.0.1",
+          "date": "2026-12-27T12:05:00Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+          "size": 17784926
+        }
+      ]
+    },
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-29T06:40:08Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+          "size": 55899346
+        },
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23T06:35:37Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+          "size": 55813536
+        },
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:12Z",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529
+        }
+      ]
+    },
+    {
+      "repo": "LinkPass888/Kazumi-Swift",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "developerName": "LinkPass888",
+      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.2.3",
+          "date": "2026-12-29T05:49:02Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "size": 21143556
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-12-26T10:47:22Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+          "size": 21073700
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-21T16:04:47Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
+          "size": 21056800
         }
       ]
     },
@@ -96,36 +276,6 @@
       ]
     },
     {
-      "repo": "oilycn/Gnoix",
-      "name": "Gnoix",
-      "bundleIdentifier": "cn.oily.gnoix",
-      "developerName": "oilycn",
-      "subtitle": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/cn.oily.gnoix.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.42",
-          "date": "2026-12-28T10:32:26Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
-          "size": 18854694
-        },
-        {
-          "version": "1.3.41",
-          "date": "2026-12-26T00:58:43Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-          "size": 19166797
-        },
-        {
-          "version": "1.3.40",
-          "date": "2026-12-24T04:27:40Z",
-          "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
-          "size": 18978288
-        }
-      ]
-    },
-    {
       "repo": "lmentor/tvbox-silicon",
       "name": "Yingxia",
       "bundleIdentifier": "com.jo32.yingxia.ios",
@@ -152,36 +302,6 @@
           "date": "2026-12-09T02:02:07Z",
           "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
           "size": 113614132
-        }
-      ]
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "name": "HentaiPark",
-      "bundleIdentifier": "com.hentaipark.hentaiPark",
-      "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hentaipark.hentaiPark.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.18.6",
-          "date": "2026-12-27T19:14:19Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-          "size": 21905095
-        },
-        {
-          "version": "0.18.5",
-          "date": "2026-12-27T10:14:04Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-          "size": 21642850
-        },
-        {
-          "version": "0.18.4",
-          "date": "2026-12-26T21:14:34Z",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-          "size": 21482863
         }
       ]
     },
@@ -259,7 +379,7 @@
           "version": "nightly",
           "date": "2026-12-27T13:27:13Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22045396
+          "size": 22123736
         },
         {
           "version": "3.8.0",
@@ -302,36 +422,6 @@
           "date": "2026-11-14T08:11:53Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "size": 25053075
-        }
-      ]
-    },
-    {
-      "repo": "Mikasa-san/Samae",
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2026-12-27T13:17:34Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-          "size": 17634007
-        },
-        {
-          "version": "3.0.1",
-          "date": "2026-12-27T12:05:00Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-          "size": 17784926
-        },
-        {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961
         }
       ]
     },
@@ -486,36 +576,6 @@
       ]
     },
     {
-      "repo": "LinkPass888/Kazumi-Swift",
-      "name": "Kazumi",
-      "bundleIdentifier": "com.linkpass.kazumi",
-      "developerName": "LinkPass888",
-      "subtitle": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "localizedDescription": "Kazumi Swift版，基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.linkpass.kazumi.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "date": "2026-12-26T10:47:22Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
-          "size": 21073700
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-21T16:04:47Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
-          "size": 21056800
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T09:38:22Z",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-          "size": 20629713
-        }
-      ]
-    },
-    {
       "repo": "81199000/DouDuo",
       "name": "抖多",
       "bundleIdentifier": "me.rrmm.douduo",
@@ -636,36 +696,6 @@
       ]
     },
     {
-      "repo": "my-name-is-alan/iDuanJu",
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.local.STV.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.38",
-          "date": "2026-12-23T06:35:37Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
-          "size": 55813536
-        },
-        {
-          "version": "1.0.37",
-          "date": "2026-12-20T19:11:12Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
-          "size": 55802529
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135
-        }
-      ]
-    },
-    {
       "repo": "SheldonJoO/TreeNB",
       "name": "树应用",
       "bundleIdentifier": "com.openssai.app",
@@ -722,36 +752,6 @@
           "date": "2026-12-19T00:58:31Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
           "size": 170557456
-        }
-      ]
-    },
-    {
-      "repo": "huami1314/Facet",
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "developerName": "huami1314",
-      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.huami.facet.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336
-        },
-        {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341
-        },
-        {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319
         }
       ]
     },
