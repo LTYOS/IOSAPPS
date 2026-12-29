@@ -10,8 +10,8 @@
       {
         "version": "2.0.7",
         "date": "2026-12-02T17:48:08Z",
-        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261229.24b052b-ios-unsigned.ipa",
-        "size": 56138025
+        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261230.4975a50-ios-unsigned.ipa",
+        "size": 56176371
       },
       {
         "version": "2.0.6",
@@ -176,6 +176,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.4",
+        "date": "2026-12-29T21:49:53Z",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.4/ryP0-2.4.ipa",
+        "size": 16648722
+      },
+      {
         "version": "2.3.2",
         "date": "2026-11-12T18:39:43Z",
         "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
@@ -186,12 +192,6 @@
         "date": "2026-11-10T20:28:12Z",
         "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3/ryP0-2.3.ipa",
         "size": 16533197
-      },
-      {
-        "version": "2.2",
-        "date": "2026-10-23T20:45:34Z",
-        "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.2/ryP0-unsigned.ipa",
-        "size": 14531954
       }
     ]
   },
@@ -870,6 +870,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.4.5",
+        "date": "2026-12-29T18:09:42Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+        "size": 4176267
+      },
+      {
         "version": "0.4.4",
         "date": "2026-12-29T13:35:18Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
@@ -880,12 +886,6 @@
         "date": "2026-12-29T10:08:10Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
         "size": 4102909
-      },
-      {
-        "version": "0.4.2",
-        "date": "2026-12-29T09:46:02Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
-        "size": 4098356
       }
     ]
   },
@@ -920,16 +920,10 @@
         "size": 68403460
       },
       {
-        "version": "0.9.3",
-        "date": "2026-12-25T17:22:55Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.3/MarcoMovie-0.9.3-ios-iphone-ipad-unsigned.ipa",
-        "size": 68079101
-      },
-      {
-        "version": "0.9.2",
-        "date": "2026-12-25T03:24:45Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.2/MarcoMovie-0.9.2-ios-iphone-ipad-unsigned.ipa",
-        "size": 67591933
+        "version": "0.2.2",
+        "date": "2026-12-22T16:22:17Z",
+        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
+        "size": 4966252
       }
     ]
   },
@@ -992,22 +986,22 @@
     "category": "utilities",
     "versions": [
       {
-        "version": "3.1",
-        "date": "2026-12-29T06:55:45Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
-        "size": 19092895
+        "version": "3.3",
+        "date": "2026-12-29T16:38:53Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
+        "size": 19581879
       },
       {
-        "version": "3.0.2",
-        "date": "2026-12-27T13:17:34Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-        "size": 17634007
+        "version": "3.2.1",
+        "date": "2026-12-29T15:25:18Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
+        "size": 19484564
       },
       {
-        "version": "3.0.1",
-        "date": "2026-12-27T12:05:00Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
-        "size": 17784926
+        "version": "3.2",
+        "date": "2026-12-29T14:57:21Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
+        "size": 19490174
       }
     ]
   },
