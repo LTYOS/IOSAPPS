@@ -6,6 +6,36 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "soci-art/3uFPSync-iOS",
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-28T17:03:14Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.9/3uFPSync-iOS-1.0.9-unsigned.ipa",
+          "size": 9883592
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-28T06:36:44Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+          "size": 10494332
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-21T16:04:17Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058
+        }
+      ]
+    },
+    {
       "repo": "pxx917144686/APP",
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
@@ -92,36 +122,6 @@
           "date": "2026-12-24T04:27:40Z",
           "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.40/Gnoix_v1.3.40.ipa",
           "size": 18978288
-        }
-      ]
-    },
-    {
-      "repo": "soci-art/3uFPSync-iOS",
-      "name": "3uFPSync-iOS",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "developerName": "soci-art",
-      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
-      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.sociart.fpsync.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-28T06:36:44Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
-          "size": 10494332
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-12-21T16:04:17Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
-          "size": 6033058
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-12-20T10:29:43Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.4/3uFPSync-iOS-1.0.4-unsigned.ipa",
-          "size": 5957882
         }
       ]
     },
@@ -806,12 +806,6 @@
           "date": "2026-12-10T01:26:49Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
           "size": 17353262
-        },
-        {
-          "version": "3.2.2",
-          "date": "2026-11-08T22:05:57Z",
-          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687
         }
       ]
     },
@@ -930,8 +924,8 @@
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa",
-          "size": 56021949
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261229.24b052b-ios-unsigned.ipa",
+          "size": 56138025
         },
         {
           "version": "2.0.6",
