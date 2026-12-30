@@ -92,6 +92,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.10.4",
+        "date": "2026-12-30T12:02:29Z",
+        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+        "size": 21911095
+      },
+      {
         "version": "3.10.3",
         "date": "2026-12-30T04:39:35Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
@@ -102,12 +108,6 @@
         "date": "2026-12-30T02:40:37Z",
         "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.2/HGhubX_3.10.2_ios.ipa",
         "size": 21892661
-      },
-      {
-        "version": "3.10.0",
-        "date": "2026-12-26T16:25:26Z",
-        "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
-        "size": 8290643
       }
     ]
   },
@@ -450,6 +450,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.3.8",
+        "date": "2026-12-30T12:09:07Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+        "size": 69218408
+      },
+      {
         "version": "3.3.7",
         "date": "2026-12-29T06:59:28Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
@@ -460,12 +466,6 @@
         "date": "2026-12-28T14:57:59Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
         "size": 69202119
-      },
-      {
-        "version": "3.3.5",
-        "date": "2026-12-28T04:15:36Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.3.5.ipa",
-        "size": 69128217
       }
     ]
   },
@@ -591,6 +591,12 @@
     "versions": [
       {
         "version": "2.2.2",
+        "date": "2026-12-30T06:08:53Z",
+        "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+        "size": 25433314
+      },
+      {
+        "version": "2.2.2",
         "date": "2026-12-27T13:25:45Z",
         "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
         "size": 25155285
@@ -600,12 +606,6 @@
         "date": "2026-12-26T10:43:06Z",
         "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
         "size": 25152372
-      },
-      {
-        "version": "2.2.1",
-        "date": "2026-11-14T08:11:53Z",
-        "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-        "size": 25053075
       }
     ]
   },
@@ -986,6 +986,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.7.1",
+        "date": "2026-12-30T13:25:12Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
+        "size": 20912520
+      },
+      {
         "version": "3.3",
         "date": "2026-12-29T16:38:53Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
@@ -996,12 +1002,6 @@
         "date": "2026-12-29T15:25:18Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
         "size": 19484564
-      },
-      {
-        "version": "3.2",
-        "date": "2026-12-29T14:57:21Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2/Samae_3.2.ipa",
-        "size": 19490174
       }
     ]
   },
@@ -1043,9 +1043,9 @@
     "versions": [
       {
         "version": "1.1.0",
-        "date": "2026-12-29T13:49:49Z",
-        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build3/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
-        "size": 9889751
+        "date": "2026-12-30T12:30:32Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
+        "size": 9893886
       },
       {
         "version": "1.1.0",
