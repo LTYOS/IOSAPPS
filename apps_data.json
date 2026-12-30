@@ -870,22 +870,22 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.4.8",
+        "date": "2026-12-30T20:09:16Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+        "size": 4244344
+      },
+      {
+        "version": "0.4.6",
+        "date": "2026-12-30T15:48:10Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+        "size": 4238354
+      },
+      {
         "version": "0.4.5",
         "date": "2026-12-29T18:09:42Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
         "size": 4176267
-      },
-      {
-        "version": "0.4.4",
-        "date": "2026-12-29T13:35:18Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-        "size": 4107636
-      },
-      {
-        "version": "0.4.3",
-        "date": "2026-12-29T10:08:10Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-        "size": 4102909
       }
     ]
   },
@@ -918,12 +918,6 @@
         "date": "2026-12-27T14:38:26Z",
         "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.4/MarcoMovie-0.9.4-ios-iphone-ipad-unsigned.ipa",
         "size": 68403460
-      },
-      {
-        "version": "0.2.2",
-        "date": "2026-12-22T16:22:17Z",
-        "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/appletv-v0.2.2/MarcoMovie-0.2.2-appletv-unsigned.ipa",
-        "size": 4966252
       }
     ]
   },
@@ -1043,9 +1037,9 @@
     "versions": [
       {
         "version": "1.1.0",
-        "date": "2026-12-30T12:30:32Z",
-        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
-        "size": 9893886
+        "date": "2026-12-30T15:48:09Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+        "size": 9883945
       },
       {
         "version": "1.1.0",
