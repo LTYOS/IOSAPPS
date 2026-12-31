@@ -10,8 +10,8 @@
       {
         "version": "2.0.7",
         "date": "2026-12-02T17:48:08Z",
-        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
-        "size": 56307160
+        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
+        "size": 56330462
       },
       {
         "version": "2.0.6",
@@ -233,9 +233,9 @@
     "versions": [
       {
         "version": "nightly",
-        "date": "2026-12-27T13:27:13Z",
+        "date": "2026-12-31T17:40:14Z",
         "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-        "size": 22123736
+        "size": 22145596
       },
       {
         "version": "3.8.0",
@@ -453,7 +453,7 @@
         "version": "3.3.9",
         "date": "2026-12-31T08:32:46Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
-        "size": 69427040
+        "size": 69424428
       },
       {
         "version": "3.3.8",
@@ -730,6 +730,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.4.0",
+        "date": "2026-12-31T16:13:28Z",
+        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+        "size": 25406829
+      },
+      {
         "version": "3.3.0",
         "date": "2026-12-25T12:07:02Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
@@ -740,12 +746,6 @@
         "date": "2026-12-24T15:18:04Z",
         "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
         "size": 25280361
-      },
-      {
-        "version": "3.1.2",
-        "date": "2026-12-22T10:39:03Z",
-        "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
-        "size": 24562638
       }
     ]
   },
@@ -786,6 +786,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.20.0",
+        "date": "2026-12-31T19:03:11Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+        "size": 23413798
+      },
+      {
         "version": "0.19.2",
         "date": "2026-12-31T02:48:13Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
@@ -796,12 +802,6 @@
         "date": "2026-12-29T12:39:21Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
         "size": 22183600
-      },
-      {
-        "version": "0.19.0",
-        "date": "2026-12-29T10:22:43Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
-        "size": 22183602
       }
     ]
   },
@@ -842,6 +842,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "1.3.44",
+        "date": "2026-12-31T16:29:58Z",
+        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.44/Gnoix_v1.3.44.ipa",
+        "size": 19791528
+      },
+      {
         "version": "1.3.43",
         "date": "2026-12-29T12:56:25Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.43/Gnoix_v1.3.43.ipa",
@@ -852,12 +858,6 @@
         "date": "2026-12-28T10:32:26Z",
         "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
         "size": 18854694
-      },
-      {
-        "version": "1.3.41",
-        "date": "2026-12-26T00:58:43Z",
-        "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-        "size": 19166797
       }
     ]
   },
@@ -980,6 +980,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.9.3",
+        "date": "2026-12-31T15:19:43Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+        "size": 21661201
+      },
+      {
         "version": "3.9.1",
         "date": "2026-12-31T06:51:02Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
@@ -990,12 +996,6 @@
         "date": "2026-12-31T03:47:04Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
         "size": 21326140
-      },
-      {
-        "version": "3.7.1",
-        "date": "2026-12-30T13:25:12Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
-        "size": 20912520
       }
     ]
   },
