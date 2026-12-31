@@ -10,8 +10,8 @@
       {
         "version": "2.0.7",
         "date": "2026-12-02T17:48:08Z",
-        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261230.4975a50-ios-unsigned.ipa",
-        "size": 56176371
+        "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
+        "size": 56307160
       },
       {
         "version": "2.0.6",
@@ -786,6 +786,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.19.2",
+        "date": "2026-12-31T02:48:13Z",
+        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
+        "size": 22833955
+      },
+      {
         "version": "0.19.1",
         "date": "2026-12-29T12:39:21Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
@@ -796,12 +802,6 @@
         "date": "2026-12-29T10:22:43Z",
         "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
         "size": 22183602
-      },
-      {
-        "version": "0.18.6",
-        "date": "2026-12-27T19:14:19Z",
-        "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-        "size": 21905095
       }
     ]
   },
@@ -870,6 +870,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.4.9",
+        "date": "2026-12-31T03:08:20Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+        "size": 4244297
+      },
+      {
         "version": "0.4.8",
         "date": "2026-12-30T20:09:16Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
@@ -880,12 +886,6 @@
         "date": "2026-12-30T15:48:10Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
         "size": 4238354
-      },
-      {
-        "version": "0.4.5",
-        "date": "2026-12-29T18:09:42Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-        "size": 4176267
       }
     ]
   },
@@ -980,6 +980,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.8.8",
+        "date": "2026-12-31T03:47:04Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
+        "size": 21326140
+      },
+      {
         "version": "3.7.1",
         "date": "2026-12-30T13:25:12Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
@@ -990,12 +996,6 @@
         "date": "2026-12-29T16:38:53Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
         "size": 19581879
-      },
-      {
-        "version": "3.2.1",
-        "date": "2026-12-29T15:25:18Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.2.1/Samae_3.2.1.ipa",
-        "size": 19484564
       }
     ]
   },
@@ -1037,9 +1037,9 @@
     "versions": [
       {
         "version": "1.1.0",
-        "date": "2026-12-30T15:48:09Z",
-        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
-        "size": 9883945
+        "date": "2026-12-31T03:53:22Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
+        "size": 9890598
       },
       {
         "version": "1.1.0",
