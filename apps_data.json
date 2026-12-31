@@ -256,7 +256,7 @@
     "bundle_id": "app.local.iPadn",
     "name": "iPadn",
     "icon_url": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/app.local.iPadn.png",
-    "subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+    "subtitle": "iOS App Store IPA downloader & installer. Public repo archived at v2.3.5; v3.0+ official builds & updates via Afdian (afdian.com/a/mengangs) & @ipadn_bot (works with or without Telegram); announcements: t.me/ipadn_official",
     "category": "utilities",
     "versions": [
       {
@@ -450,6 +450,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.3.9",
+        "date": "2026-12-31T08:32:46Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+        "size": 69427040
+      },
+      {
         "version": "3.3.8",
         "date": "2026-12-30T12:09:07Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
@@ -460,12 +466,6 @@
         "date": "2026-12-29T06:59:28Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
         "size": 69202904
-      },
-      {
-        "version": "3.3.6",
-        "date": "2026-12-28T14:57:59Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa",
-        "size": 69202119
       }
     ]
   },
@@ -702,6 +702,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "2.4",
+        "date": "2026-12-31T11:20:09Z",
+        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+        "size": 17924762
+      },
+      {
         "version": "2.3",
         "date": "2026-12-27T08:36:23Z",
         "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
@@ -712,12 +718,6 @@
         "date": "2026-12-25T12:05:24Z",
         "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.2/GuoDuo-2.2-unsigned.ipa",
         "size": 16519079
-      },
-      {
-        "version": "2.1",
-        "date": "2026-12-24T15:38:25Z",
-        "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.1/GuoDuo-2.1-unsigned.ipa",
-        "size": 16441690
       }
     ]
   },
@@ -870,6 +870,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "0.4.12",
+        "date": "2026-12-31T08:22:32Z",
+        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+        "size": 4251661
+      },
+      {
         "version": "0.4.9",
         "date": "2026-12-31T03:08:20Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
@@ -880,12 +886,6 @@
         "date": "2026-12-30T20:09:16Z",
         "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
         "size": 4244344
-      },
-      {
-        "version": "0.4.6",
-        "date": "2026-12-30T15:48:10Z",
-        "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-        "size": 4238354
       }
     ]
   },
@@ -980,6 +980,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.9.1",
+        "date": "2026-12-31T06:51:02Z",
+        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+        "size": 21593961
+      },
+      {
         "version": "3.8.8",
         "date": "2026-12-31T03:47:04Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
@@ -990,12 +996,6 @@
         "date": "2026-12-30T13:25:12Z",
         "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.7.1/Samae_3.7.1.ipa",
         "size": 20912520
-      },
-      {
-        "version": "3.3",
-        "date": "2026-12-29T16:38:53Z",
-        "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.3/Samae_3.3.ipa",
-        "size": 19581879
       }
     ]
   },
@@ -1037,9 +1037,9 @@
     "versions": [
       {
         "version": "1.1.0",
-        "date": "2026-12-31T03:53:22Z",
-        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build9/3uFPSync-iOS-1.1.0-build9-unsigned.ipa",
-        "size": 9890598
+        "date": "2026-12-31T06:09:14Z",
+        "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build10/3uFPSync-iOS-1.1.0-build10-unsigned.ipa",
+        "size": 9892501
       },
       {
         "version": "1.1.0",
