@@ -6,6 +6,66 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "Mikasa-san/Samae",
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.9.9",
+          "date": "2027-01-01T16:08:35Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+          "size": 22845097
+        },
+        {
+          "version": "3.9.3",
+          "date": "2026-12-31T15:19:43Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 21661201
+        },
+        {
+          "version": "3.9.1",
+          "date": "2026-12-31T06:51:02Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
+          "size": 21593961
+        }
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01T15:49:15Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "size": 173999024
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-22T17:28:23Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-20T14:20:57Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977
+        }
+      ]
+    },
+    {
       "repo": "LinkPass888/Kazumi-Swift",
       "name": "Kazumi",
       "bundleIdentifier": "com.linkpass.kazumi",
@@ -212,36 +272,6 @@
           "date": "2026-12-24T15:18:04Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
           "size": 25280361
-        }
-      ]
-    },
-    {
-      "repo": "Mikasa-san/Samae",
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "developerName": "Mikasa-san",
-      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.hitori.samae.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.9.3",
-          "date": "2026-12-31T15:19:43Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
-          "size": 21661201
-        },
-        {
-          "version": "3.9.1",
-          "date": "2026-12-31T06:51:02Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.1/Samae_3.9.1.ipa",
-          "size": 21593961
-        },
-        {
-          "version": "3.8.8",
-          "date": "2026-12-31T03:47:04Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.8.8/Samae_3.8.8.ipa",
-          "size": 21326140
         }
       ]
     },
@@ -744,36 +774,6 @@
       ]
     },
     {
-      "repo": "ccch1mneyyy/dsh-Go",
-      "name": "DSH Go",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/io.github.ccch1mneyyy.dshgo.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-22T17:28:23Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-          "size": 171934776
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-20T14:20:57Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "size": 171337977
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-19T00:58:31Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
-          "size": 170557456
-        }
-      ]
-    },
-    {
       "repo": "Sle2p/AniCh",
       "name": "AniCh",
       "bundleIdentifier": "app.anich",
@@ -942,8 +942,8 @@
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
-          "size": 56330462
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270102.94fd357-ios-unsigned.ipa",
+          "size": 56375613
         },
         {
           "version": "2.0.6",
