@@ -316,6 +316,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.2.4",
+        "date": "2027-01-01T12:35:37Z",
+        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+        "size": 21189714
+      },
+      {
         "version": "3.2.3",
         "date": "2026-12-29T05:49:02Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
@@ -326,12 +332,6 @@
         "date": "2026-12-26T10:47:22Z",
         "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
         "size": 21073700
-      },
-      {
-        "version": "3.2.1",
-        "date": "2026-12-21T16:04:47Z",
-        "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
-        "size": 21056800
       }
     ]
   },
@@ -450,6 +450,12 @@
     "category": "utilities",
     "versions": [
       {
+        "version": "3.4.0",
+        "date": "2027-01-01T07:40:02Z",
+        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+        "size": 69461021
+      },
+      {
         "version": "3.3.9",
         "date": "2026-12-31T08:32:46Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
@@ -460,12 +466,6 @@
         "date": "2026-12-30T12:09:07Z",
         "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
         "size": 69218408
-      },
-      {
-        "version": "3.3.7",
-        "date": "2026-12-29T06:59:28Z",
-        "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-        "size": 69202904
       }
     ]
   },
