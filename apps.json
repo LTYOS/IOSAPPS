@@ -6,6 +6,36 @@
   "icon": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/source_icon.jpeg",
   "apps": [
     {
+      "repo": "coflyn/Mori",
+      "name": "Mori",
+      "bundleIdentifier": "com.mori.downloader",
+      "developerName": "coflyn",
+      "subtitle": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
+      "localizedDescription": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
+      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.mori.downloader.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "4.10.1",
+          "date": "2027-01-01T02:22:00Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "size": 2342454
+        },
+        {
+          "version": "4.10.0",
+          "date": "2026-12-24T01:37:13Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+          "size": 2337623
+        },
+        {
+          "version": "4.9.0",
+          "date": "2026-12-16T23:25:27Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
+          "size": 2293453
+        }
+      ]
+    },
+    {
       "repo": "twobirdsfly/Hentai-Park",
       "name": "HentaiPark",
       "bundleIdentifier": "com.hentaipark.hentaiPark",
@@ -680,36 +710,6 @@
           "date": "2026-12-24T04:32:20Z",
           "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
           "size": 7485332
-        }
-      ]
-    },
-    {
-      "repo": "coflyn/Mori",
-      "name": "Mori",
-      "bundleIdentifier": "com.mori.downloader",
-      "developerName": "coflyn",
-      "subtitle": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
-      "localizedDescription": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
-      "iconURL": "https://raw.githubusercontent.com/LTYOS/IOSAPPS/main/icons/com.mori.downloader.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "4.10.0",
-          "date": "2026-12-24T01:37:13Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-          "size": 2337623
-        },
-        {
-          "version": "4.9.0",
-          "date": "2026-12-16T23:25:27Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.9.0/Mori-v4.9.0-iOS-Unsigned.ipa",
-          "size": 2293453
-        },
-        {
-          "version": "4.8.0",
-          "date": "2026-12-04T23:22:24Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-          "size": 2289238
         }
       ]
     },
